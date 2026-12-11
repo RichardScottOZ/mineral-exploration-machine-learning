@@ -973,7 +973,7 @@ If listed it is assumed they are generally data, if just pictures like WMS it wi
 * [SIG Andes](http://mapsref.brgm.fr/wxs/1GG/SIGAndes_BRGM) -> Andes geology
 
 ## Europe
-[EGDI](maps.europe-geology.eu/wfs/) -> EGDI Minerals
+* [EGDI](http://maps.europe-geology.eu/wfs/) -> EGDI Minerals
 ### Britain
 * [BGS](https://ogcapi.bgs.ac.uk/collections?f=html) -> British Geological Survey
  * [Geoindex](https://mapapps2.bgs.ac.uk/geoindex/home.html?topic=Minerals&_ga=2.203824336.1992427000.1668901218-659606051.1668901218) -> mineral occurrence example
@@ -1481,6 +1481,7 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
   * [geoh5vista](https://github.com/derek-kinakin/geoh5vista)
   * [gams](https://github.com/eroots/gams) -> magnetic data analysis
  	* [paper](https://www.earthdoc.org/content/journals/10.3997/1365-2397.fb2024019) - A Framework for Mineral Geoscience Data and Model Portability - geoh5
+* [geostrix](https://github.com/Matt-Mendes-ai/geostrix) -> Lightweight, open-source 3D software for mineral exploration: drillholes, geochemistry, geophysics
 
 * [Rayshader](https://github.com/tylermorganwall/rayshader)
 * [Vdeo](https://github.com/marcomusy/vedo)
