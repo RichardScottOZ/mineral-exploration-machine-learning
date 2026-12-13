@@ -324,6 +324,7 @@ Suggestions welcome: open a discussion, issue or pull request.
   * [paper](https://www.sciencedirect.com/science/article/pii/S0098300425002468?via%3Dihub)
 * [Paleocoordinates Calculator](https://zenodo.org/records/19332776) -> A user-friendly online tool for paleocoordinate calculation and 3D visualization 
   * [paper](https://www.nature.com/articles/s41598-026-46309-z#ref-CR30)
+* [pyyBasinSubs[(https://github.com/GeoLarryLai/pyBasinSubs) -> 1D and 2D backstripping and decompaction basin analysi
   
 ## Geophysics
 ### General
