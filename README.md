@@ -1531,6 +1531,7 @@ geometries
   * [xgcm](https://github.com/xgcm/xhistogram) -> Histograms with labels
   * [xrft](https://github.com/RichardScottOZ/xrft) -> Xarray based Fourier Transforms
   * [xvec](https://xvec.readthedocs.io/en/stable/index.html) -> Vector data cubes for Xarray
+* [geoaggro-smooth](https://github.com/GeoagrobyTEK/geoagro-smooth) -> Smooth the pixel stairs out of polygonized classified rasters 
 ### R  
 * [Raster](https://rspatial.org/raster/spatial/8-rastermanip.html) -> R library
 * [terra](https://github.com/rspatial/terra) -> provides methods to manipulate geographic (spatial) data in "raster" and "vector" form.
@@ -1656,6 +1657,7 @@ ok ## Data Conversion
 * [Grid_aeromag](https://github.com/rmorel/grid-aeromag) -> Brazilian gridding example
 * [pyinterp](https://github.com/CNES/pangeo-pyinterp/tree/master) -> Multidimensional gridding via Boost
 * [Pseudogravity](http://www.cpgg.ufba.br/sato/cursos/geo542/all.f) -> From Blakely, 95
+
 ### Inversion
 * [SimPEG](https://github.com/RichardScottOZ/simpeg)
   * [Mira Geoscience Fork](https://github.com/MiraGeoscience/simpeg) -> Used for geoapps
