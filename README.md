@@ -592,6 +592,7 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
 ### Agents
 * [GeoAgent](https://github.com/Yusin2Chen/GeoAgent) -> An LLM Agent for Automatic Geospatial Data Analysis
   * [paper](https://arxiv.org/abs/2410.18792)
+* [GeoNemo](https://github.com/NVIDIA/geonemo) -> GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents
 
 # Remote Sensing
 * [AiTLAS](https://github.com/biasvariancelabs/aitlas-arena) -> an open-source benchmark suite for evaluating state-of-the-art deep learning approaches for image classification in Earth Observation
