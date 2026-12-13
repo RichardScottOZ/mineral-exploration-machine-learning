@@ -2755,6 +2755,9 @@ https://www.mdpi.com/2076-3263/16/3/118 -> Neural Network Inversion Algorithm fo
 - https://www.sciencedirect.com/science/article/pii/S2666544121000253 - Microleveling aerogeophysical data using deep convolutional network and MoG-RPCA
 - https://www.researchgate.net/publication/368550674_Objective_classification_of_high-resolution_geophysical_data_Empowering_the_next_generation_of_mineral_exploration_in_Sierra_Leone
 - https://datarock.com.au/blog/transfer-learning-with-seismic-attributes -> Transfer Learning with Seismic Attributes
+
+- https://arxiv.org/abs/2604.02179 -> Irregularly and incompletely sampled random fields in the Earth sciences: Analysis and synthesis of parameterized covariance models
+
 #### Potential Fields
 - https://api.research-repository.uwa.edu.au/ws/portalfiles/portal/390212334/THESIS_-_DOCTOR_OF_PHILOSOPHY_-_SMITH_Luke_Thomas_-_2023_.pdf -> Potential Field Geophysics Enhancement Using Conteporary Deep Learning
 - https://ieeexplore.ieee.org/abstract/document/10767251 -> A Stable Method for Estimating the Derivatives of Potential Field Data Based on Deep Learning ->  [UNSEEN]
