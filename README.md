@@ -271,8 +271,12 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [Sub3DNet1.0: a deep-learning model for regional-scale 3D subsurface structure mapping](https://gmd.copernicus.org/articles/14/3421/2021/)
 
 ## Stratigraphy
+* [geolex](https://github.com/earthhistoryviz/geolex) -> Geolex allows you to deploy a lexicon site for a single geographic region
+ * [website](https://geolex.org)
+ * [USGS geolex](https://ngmdb.usgs.gov/Geolex) - separate USGS lexicon
 * [Predicatops](https://github.com/JustinGOSSES/predictatops) -> Stratigraphic predication designed for hydrocarbon
 * [stratal-geometries](https://github.com/jessepisel/stratal-geometries) -> Predicting Stratigraphic Geometries from Subsurface Well Logs
+
 
 ## Structural
 * [APGS](https://github.com/ondrolexa/apsg) -> Structural geology package
