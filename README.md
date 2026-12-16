@@ -1663,6 +1663,7 @@ ok ## Data Conversion
 * [Grid_aeromag](https://github.com/rmorel/grid-aeromag) -> Brazilian gridding example
 * [pyinterp](https://github.com/CNES/pangeo-pyinterp/tree/master) -> Multidimensional gridding via Boost
 * [Pseudogravity](http://www.cpgg.ufba.br/sato/cursos/geo542/all.f) -> From Blakely, 95
+* [Quadtree Minimum Curvature style Gridding](https://github.com/RichardScottOZ/quadtree-minimum-curvature-gridding) -> Grid at difference scales depending on data density
 
 ### Inversion
 * [SimPEG](https://github.com/RichardScottOZ/simpeg)
