@@ -1582,6 +1582,7 @@ geometries
 * [GOCAD SG Grid Reader](https://github.com/RichardScottOZ/GOCAD_SG_Grid_Reader)
 	* [geomodel-2-3dweb](https://github.com/RichardScottOZ/geomodel-2-3dweb) -> In here they have a method to extract data from binary GOCAD SG Grids
 * [GOCAD TS Surface Reader](https://github.com/RichardScottOZ/GOCAD_TS-Surface-Reader) -> GOCAD TS Surface Reader
+* [pygocad](https://github.com/RichardScottOZ/pygocad) -> GOCAD data format reader and converter
 
 ### Leapfrog
 * [Leapfrog Mesh Reader](https://github.com/ThomasMGeo/leapfrogmshreader) -> Read Leapfrog .msh files
