@@ -1556,12 +1556,20 @@ geometries
 ## Data Collection
 * [PiAutoStage](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2021GC009693) -> 'An Open-Source 3D Printed Tool for the Automatic Collection of High-Resolution Microscope Imagery;' designed for mineral samples.
 
-ok ## Data Conversion
-### GOCAD
-* [AuScope](https://github.com/RichardScottOZ/geomodel-2-3dweb) -> Data from binary GOCAD models
-* [GOCAD SG Grid Reader](https://github.com/RichardScottOZ/GOCAD_SG_Grid_Reader)
-	* [geomodel-2-3dweb](https://github.com/RichardScottOZ/geomodel-2-3dweb) -> In here they have a method to extract data from binary GOCAD SG Grids
-* [GOCAD TS Surface Reader](https://github.com/RichardScottOZ/GOCAD_TS-Surface-Reader) -> GOCAD TS Surface Reader
+## Data Conversion
+### General
+* [AEM to seg-y](https://github.com/Neil-Symington/AEM2SEG-Y)
+* [ASEG GDF2](https://github.com/kinverarity1/aseg_gdf2)
+* [CGG Outfile reader](https://github.com/RichardScottOZ/CGG-Out-Reader)
+* [geoh5 bridge](https://github.com/RichardScottOZ/geoh5-bridge)
+* [Geophysics Data Reverse Engineering](https://github.com/RichardScottOZ/geophysics-data-reverse-engineering) -> framework for analysing and reverse engineering legacy binary geophysics data formats
+* [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
+* [PDF Miner](https://github.com/euske/pdfminer)
+* [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
+
+### Datamine
+* [mining-ds-toolkit](https://github.com/matthew-nimmo/mining-ds-toolkit) -> Datamine binary converter
+  * [python conversion fork](https://github.com/RichardScottOZ/mining-ds-toolkit)
 
 ### Geosoft
 * [Geosoft Grid to Raster](https://github.com/RichardScottOZ/Geosoft-Grid-to-Raster)
@@ -1569,18 +1577,17 @@ ok ## Data Conversion
   * [Loop Geosoft Grid](https://github.com/Loop3D/geosoft_grid) -> old version
 * [PYGDB](https://github.com/jcapriot/pygdb) -> Geosoft gdb and grd conversion in python and rust
 
-* [AEM to seg-y](https://github.com/Neil-Symington/AEM2SEG-Y)
-* [ASEG GDF2](https://github.com/kinverarity1/aseg_gdf2)
-* [CGG Outfile reader](https://github.com/RichardScottOZ/CGG-Out-Reader)
-* [geoh5 bridge](https://github.com/RichardScottOZ/geoh5-bridge)
-* [Geophysics Data Reverse Engineering](https://github.com/RichardScottOZ/geophysics-data-reverse-engineering) -> framework for analysing and reverse engineering legacy binary geophysics data formats
+### GOCAD
+* [AuScope](https://github.com/RichardScottOZ/geomodel-2-3dweb) -> Data from binary GOCAD models
+* [GOCAD SG Grid Reader](https://github.com/RichardScottOZ/GOCAD_SG_Grid_Reader)
+	* [geomodel-2-3dweb](https://github.com/RichardScottOZ/geomodel-2-3dweb) -> In here they have a method to extract data from binary GOCAD SG Grids
+* [GOCAD TS Surface Reader](https://github.com/RichardScottOZ/GOCAD_TS-Surface-Reader) -> GOCAD TS Surface Reader
 
-* [Leapfrog Mesh Reader](https://github.com/ThomasMGeo/leapfrogmshreader)
-* [mining-ds-toolkit](https://github.com/matthew-nimmo/mining-ds-toolkit) -> Datamine binary converter
-  * [python conversion fork](https://github.com/RichardScottOZ/mining-ds-toolkit)
-* [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
-* [PDF Miner](https://github.com/euske/pdfminer)
-* [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
+### Leapfrog
+* [Leapfrog Mesh Reader](https://github.com/ThomasMGeo/leapfrogmshreader) -> Read Leapfrog .msh files
+* [pylfreader](https://github.com/RichardScottOZ/pylfread) -> Read and convert various generations of leapfrog binary formats natively
+
+
 
 ## Geochemistry
 * [Pygeochemtools](https://github.com/RADutchie/pygeochemtools) -> library and command line to enable rapid QC and plotting of geochemical data
