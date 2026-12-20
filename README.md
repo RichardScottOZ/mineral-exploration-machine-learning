@@ -1571,6 +1571,7 @@ geometries
 * [AEM to seg-y](https://github.com/Neil-Symington/AEM2SEG-Y)
 * [ASEG GDF2](https://github.com/kinverarity1/aseg_gdf2)
 * [CGG Outfile reader](https://github.com/RichardScottOZ/CGG-Out-Reader)
+* [ecw2tif](https://github.com/itamarwe/ecw2tiff) -> Convert ecw files to tiff files without needing sdk
 * [geoh5 bridge](https://github.com/RichardScottOZ/geoh5-bridge)
 * [Geophysics Data Reverse Engineering](https://github.com/RichardScottOZ/geophysics-data-reverse-engineering) -> framework for analysing and reverse engineering legacy binary geophysics data formats
 * [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
