@@ -608,8 +608,6 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
   * [paper](https://arxiv.org/abs/2410.18792)
 * [GeoNemo](https://github.com/NVIDIA/geonemo) -> GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents
 
-
-
 # Remote Sensing
 * [AiTLAS](https://github.com/biasvariancelabs/aitlas-arena) -> an open-source benchmark suite for evaluating state-of-the-art deep learning approaches for image classification in Earth Observation
 * [CIMAE](https://github.com/Modexus/torchgeo) -> CIMAE - Channel Independent Masked Autoencoder
@@ -3242,6 +3240,7 @@ The below are a collection of works from when I was doing a review
 - https://www.sciencedirect.com/science/article/pii/S0169136824002154 -> Three-dimensional mineral prospectivity mapping based on natural language processing and random forests: A case study of the Xiyu diamond deposit, China
 #### LLM
 - https://www.sciencedirect.com/science/article/abs/pii/S0952197625036838 -> A domain-specific language model for engineering-scale geological reasoning and mineral exploration in the Qin-Hang belt [UNSEEN]
+- https://www.researchgate.net/publication/417874900_A_perspective_on_data_science_and_geochemistry_for_tomorrow%27s_resources -> A perspective on data science and geochemistry for tomorrow's resources
 - https://arxiv.org/pdf/2401.16822 - EarthGPT: A Universal Multi-modal Large Language Model for Multi-sensor Image Comprehension in Remote Sensing Domain
 - https://link.springer.com/article/10.1007/s12371-024-01011-2 -> Can AI Get a Degree in Geoscience? Performance Analysis of a GPT-Based Artificial Intelligence System Trained for Earth Science (GeologyOracle)
 - https://www.mdpi.com/2076-3263/15/10/382 -> Fusing Geoscience Large Language Models and Lightweight RAG for Enhanced Geological Question Answering 
