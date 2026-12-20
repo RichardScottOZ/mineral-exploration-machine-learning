@@ -703,8 +703,6 @@ bands in a multispectral image
 * [Unmamba](https://github.com/Preston-Dong/UNMamba) -> Cascaded Spatial–Spectral Mamba for Blind Hyperspectral Unmixing
   * [paper](https://ieeexplore.ieee.org/document/10902420)
 
-A Joint Multi-Scale Graph Attention and Classify-Driven Autoencoder Framework for Hyperspectral Unmixing
-
 ## Hyperspectral
 * [CasFormer: Cascaded Transformers for Fusion-aware Computational Hyperspectral Imaging](https://github.com/danfenghong/Information_Fusion_CasFormer)
 * [Spectral Normalization for Keras](https://github.com/IShengFang/SpectralNormalizationKeras) 
@@ -3221,6 +3219,7 @@ The below are a collection of works from when I was doing a review
 - https://www.researchgate.net/publication/233039694_Geological_mapping_using_Landsat_Thematic_Mapper_imagery_in_Almeria_Province_south-east_Spain
 - https://www.researchgate.net/publication/263542786_WEIGHTS_DERIVED_FROM_HYPERSPECTRAL_DATA_TO_FACILITATE_AN_OPTIMAL_FIELD_SAMPLING_SCHEME_FOR_POTENTIAL_MINERALS
 ### Other
+- https://ieeexplore.ieee.org/document/10858757 -> A Joint Multi-Scale Graph Attention and Classify-Driven Autoencoder Framework for Hyperspectral Unmixing
 - https://www.researchgate.net/publication/341611032_ASTER_spectral_band_ratios_for_lithological_mapping_A_case_study_for_measuring_geological_offset_along_the_Erkenek_Segment_of_the_East_Anatolian_Fault_Zone_Turkey
 - https://www.researchgate.net/publication/379960654_From_sensor_fusion_to_knowledge_distillation_in_collaborative_LIBS_and_hyperspectral_imaging_for_mineral_identification
 - https://www.researchgate.net/publication/229383008_Hydrothermal_Alteration_Mapping_at_Bodie_California_using_AVIRIS_Hyperspectral_Data
@@ -3231,6 +3230,7 @@ The below are a collection of works from when I was doing a review
 - https://www.researchgate.net/publication/340652300_New_logical_operator_algorithms_for_mapping_of_hydrothermally_altered_rocks_using_ASTER_data_A_case_study_from_central_Turkey
 - https://www.researchgate.net/publication/324938267_Regional_geology_mapping_using_satellite-based_remote_sensing_approach_in_Northern_Victoria_Land_Antarctica
 - https://www.mdpi.com/2072-4292/17/11/1878 -> Scalable Hyperspectral Enhancement via Patch-Wise Sparse Residual Learning: Insights from Super-Resolved EnMAP Data
+
 
 ### Natural Language Processing
 - https://www.researchgate.net/publication/390874026_Assessing_named_entity_recognition_by_using_geoscience_domain_schemas_the_case_of_mineral_systems
