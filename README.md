@@ -893,6 +893,7 @@ If listed it is assumed they are generally data, if just pictures like WMS it wi
 
 ## World
 * [Critical Minerals and Deposits](https://portal.ga.gov.au/metadata/geochemistry/inorganic-geochemistry/critical-minerals-deposits-and-geochemistry/345cfeb7-9832-4c95-9f2e-59ec20cb1d91)
+* [Global AEM Catalog](https://apps.usgs.gov/aemcatalog/) -> Growing collection of links to AEM surveys globally
 * [PANGAEA](https://www.pangaea.de/api/v1/) -> Data Publisher for Earth & Environmental Science
 
 ## Australia
