@@ -399,18 +399,18 @@ Suggestions welcome: open a discussion, issue or pull request.
 	* [paper](https://www.researchgate.net/publication/348697645_3D_geological_structure_inversion_from_Noddy-generated_magnetic_data_using_deep_learning_methods)
 
 ### Seismic
-* [StorSeismic](https://github.com/swag-kaust/storseismic) -> An approach to pre-train a neural network to store seismic data features
 * [PINNtomo](https://github.com/tianyining/PINNtomo) -> Seismic tomography using physics-informed neural networks
 	* [paper](https://arxiv.org/abs/2104.01588)
+* [StorSeismic](https://github.com/swag-kaust/storseismic) -> An approach to pre-train a neural network to store seismic data features
+* [torchseis](https://github.com/JintaoLee-Roger/torchseis) -> 3D Deep Learning Framework for Seismic and Subsurface Modeling
+  * [paper](https://www.nature.com/articles/s44172-025-00576-2) -> Memory-efficient full-volume inference for large-scale 3D dense prediction without performance degradation
+
 ### Seismology
 * [obspy](https://github.com/obspy/obspy) -> framework for processing seismological
 
 ### Petrophysics
 * [ML4Rocks](https://github.com/clberube/ml4rocks) -> Some intro work
 
-### Seismic
-* [torchseis](https://github.com/JintaoLee-Roger/torchseis) -> 3D Deep Learning Framework for Seismic and Subsurface Modeling
-  * [paper](https://www.nature.com/articles/s44172-025-00576-2) -> Memory-efficient full-volume inference for large-scale 3D dense prediction without performance degradation
 
 ### Tectonics
 * [Discern detachment of the subducting slab in an ancient subduction zone using machine learning](https://github.com/dzheng2333/basalt_geochemistry) -> Notebook
@@ -698,6 +698,7 @@ bands in a multispectral image
 * [Pysptools](https://github.com/RichardScottOZ/pysptools) -> also has useful heuristic algorithms
 * [Spectral Python](https://github.com/spectralpython/spectral)
 * [Spectral Dataset RockSL](https://github.com/RichardScottOZ/spectral-dataset-RockSL) -> Open spectral dataset
+* [Spectral Library Viewer](https://solve-geosolutions.github.io/datarock_speclib_viewer/?types=Minerals) -> Website for viewing spectral reference library data from USGS etc.
 * [Unmixing](https://github.com/RichardScottOZ/unmixing)
 * [Unmamba](https://github.com/Preston-Dong/UNMamba) -> Cascaded Spatial–Spectral Mamba for Blind Hyperspectral Unmixing
   * [paper](https://ieeexplore.ieee.org/document/10902420)
