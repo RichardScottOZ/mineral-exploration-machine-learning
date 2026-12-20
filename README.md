@@ -593,11 +593,21 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
   * [GeoSIRR: Geological Section Interpretation, Reconstruction & Refinement](https://zenodo.org/records/18097054) -> Zenodo Code 
   * [paper](https://egusphere.copernicus.org/preprints/2026/egusphere-2025-6545/) -> GeoSIRR 1.0: Conversational Geological Cross-Section Modeling Using Large Language Models 
 
+### Petrophysics
+* [WellLogBench](https://github.com/RichardScottOZ/WelllLogBench) -> Training dataset for models
+  * [model(https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench) -> Model Repository
+  * [paper](https://arxiv.org/abs/2612.29327v1)
+  * [website](https://welllogbench.com/)
+* [petrophys](https://github.com/sambalshikhar/petrophys) -> petrophysics from well logs via llm
+  * [website - petrophysics](https://welllogbench.com/petrophys/) 
+  * [harness](https://github.com/sambalshikhar/PetroHarness) -> harness for petrophysics
 
 ### Agents
 * [GeoAgent](https://github.com/Yusin2Chen/GeoAgent) -> An LLM Agent for Automatic Geospatial Data Analysis
   * [paper](https://arxiv.org/abs/2410.18792)
 * [GeoNemo](https://github.com/NVIDIA/geonemo) -> GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents
+
+
 
 # Remote Sensing
 * [AiTLAS](https://github.com/biasvariancelabs/aitlas-arena) -> an open-source benchmark suite for evaluating state-of-the-art deep learning approaches for image classification in Earth Observation
