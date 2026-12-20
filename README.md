@@ -1509,10 +1509,11 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [geoutils](https://github.com/GlacioHack/geoutils) -> geospatial analysis and foster inter-operability between other Python GIS packages.
 ## Vector Data
 ### Python
-* [Geopandas](https://geopandas.org/en/stable/)
+* [Geopandas](https://geopandas.org/en/stable/) -> Vector datasets to dataframes
   * [Dask-geopandas](https://github.com/RichardScottOZ/dask-geopandas)
     * [Tutorial](https://github.com/martinfleis/dask-geopandas-tutorial)
   * [geofileops](https://github.com/geofileops/geofileops) -> Increased speed spatial joins via database functions and geopackage
+* [geopolars](https://github.com/pola-rs/geopolars) -> Vector datasets to dataframes
 * [Kart](https://github.com/koordinates/kart) -> Distributed version control for daata
 * [PyESRIDump](https://github.com/RichardScottOZ/pyesridump) -> Library to grab data at scale from ESRI Rest 
 * [DuckDB Spatial Extension](https://duckdb.org/docs/stable/core_extensions/spatial/overview.html) -> Can also use standalone no install necessary executable
