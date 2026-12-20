@@ -373,6 +373,7 @@ Suggestions welcome: open a discussion, issue or pull request.
   * [paper](https://www.researchgate.net/profile/Hakim-Saibi-2/publication/392579623_Comparison_of_Deep_Learning_Models_for_1D_Magnetotelluric_Inversion/links/6849494ac33afe388acb5380/Comparison-of-Deep-Learning-Models-for-1D-Magnetotelluric-Inversion.pdf)
 * [GP-Cubed](https://github.com/williamjsdavis/GP-cubed/tree/main/neural-operator-geophysics) -> Gaussian Processes for GeoPhysics and Geology Playground
   * [article](https://posgeo.wordpress.com/2026/02/13/using-neuraloperator-for-geophysical-surrogate-modeling/) -> Using NeuralOperator for Geophysical Surrogate Modeling
+* [pyregtools](https://github.com/eric-brandao/pyregtools) -> Python tools for solving, regularizing and investigating discrete inverse problems.
 
 #### Euler deconvolution
 - https://legacy.fatiando.org/gallery/gravmag/euler_moving_window.html
