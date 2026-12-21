@@ -337,6 +337,7 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [Geophysics Blakey](https://github.com/RichardScottOZ/geophysics-blakely)
   * [Fortran version](https://github.com/VictorCarreira/Geophysics) -> ports of Blakely geophysics algorithms
 * [Gridmerger](https://github.com/RichardScottOZ/Gridmerger) -> Merge many overlapping grids with polynomial fitting and blending
+* [GammaSpec](https://www.gammaspec.com.au/) -> Airborne Radiometrics processing
 
 ### Structural
 * [Structural Geophysics Tools](https://github.com/swaxi/SGTool) -> QGIS aimed
