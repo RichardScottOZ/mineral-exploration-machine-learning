@@ -1115,6 +1115,32 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [Magnetics Information Consortium](https://www2.earthref.org/MagIC/search) -> paleomagnetic, geomagnetic, rock magnetic
 * [Earthchem](https://www.earthchem.org/) -> Community-driven preservation, discovery, access, and visualization of geochemical, geochronological, and petrological data
 * [PANGAEA](https://www.pangaea.de/) -> Earth and environmental science data 
+* [Public-Mineral-Exploration-Data](https://github.com/RichardScottOZ/Public-Mineral-Exploration-Data) -> Unified 13-domain global mineral exploration catalog (163 portals, 227k+ curated rows across geophysics, geology maps, drilling, geochemistry, geochronology, deposits, 3D models, tenements & prospectivity)
+* [ASI PRISMA Hyperspectral Mission (30m VNIR-SWIR)](https://prisma.asi.it/) -> remote sensing (HDF5)
+* [AusGeochem / Lithodat Open Geochemistry & Geochronology Platform](https://www.ausgeochem.org/) -> geochemistry (REST_API)
+* [Copernicus GLO-30 / GLO-90 Global Digital Elevation Model](https://dataspace.copernicus.eu/) -> topography
+* [DLR EnMAP Hyperspectral Satellite Mission (30m VNIR-SWIR)](https://www.enmap.org/) -> remote sensing (TIF)
+* [EarthChem Portal / GEOROC / PetDB Global Geochemistry](https://portal.earthchem.org) -> geochemistry (REST_API)
+* [EarthScope / IRIS EMC 3D Earth Model Catalog](https://data.earthscope.org/app/products/portal/emc_model_catalog.html) -> 3d models, geophysics
+* [Element 84 Earth Search STAC API (Sentinel-2 / Landsat / Copernicus DEM)](https://earth-search.aws.element84.com/v1) -> remote sensing (STAC_API)
+* [FABDEM (Forest And Buildings removed Copernicus 30m DEM)](https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn) -> topography (COG)
+* [GEBCO Global Bathymetry & Topography Grid (15 arc-sec)](https://www.gebco.net/data_and_products/gridded_bathymetry_data/) -> topography (NC)
+* [GEOROC 2.0 / DIGIS Global Geochemistry of Rocks of the Oceans and Continents](https://georoc.eu/) -> geochemistry (DATAVERSE_CSV)
+* [Geochron.org (EarthChem / IEDA Global U-Pb & Ar-Ar Geochronology)](https://www.geochron.org/) -> geochronology (REST_API)
+* [IAEA UThDEPO (World Uranium & Thorium Deposits), NFCFDB & Radiometrics Publications](https://infcis.iaea.org/UTHDEPO/Deposits) -> geophysics
+* [ICGEM Global Gravity Field Models (GFZ)](https://icgem.gfz-potsdam.de/tom_longtime) -> geophysics
+* [Microsoft Planetary Computer STAC API (ASTER L1T / Sentinel-2 / Landsat / NASADEM)](https://planetarycomputer.microsoft.com/) -> remote sensing (STAC_API)
+* [NASA / JPL ECOSTRESS Spectral Library v1.0](https://speclib.jpl.nasa.gov/) -> remote sensing
+* [NASA / JPL EMIT L2B Estimated Surface Mineral Identification (ISS Hyperspectral)](https://earth.jpl.nasa.gov/emit/) -> remote sensing (NC)
+* [NASADEM / SRTM 1-Arc-Second Global (30m)](https://www.earthdata.nasa.gov/data/projects/nasadem) -> topography (COG)
+* [OneGeology Global Portal (WMS / WFS Registry)](https://portal.onegeology.org) -> geology maps (WFS)
+* [OpenTopography Global DEM & LiDAR API](https://opentopography.org/) -> topography (REST_API)
+* [PetDB — Petrological Database of the Ocean Floor (EarthChem / IEDA)](https://search.earthchem.org/) -> geochemistry (REST_API)
+* [USGS Global Airborne Electromagnetic (AEM) Catalog](https://apps.usgs.gov/aemcatalog/) -> geophysics (ARCGIS)
+* [USGS Spectral Library Version 7 & NASA/JPL EMIT / ECOSTRESS](https://crustal.usgs.gov/speclab/QueryAll07a.php) -> remote sensing
+### Antarctica
+* [British Antarctic Survey (BAS) Solid Earth & Polar Geophysics](https://data.bas.ac.uk/datasets.php?topic=Solid+Earth&term=Geomagnetism) -> geophysics, petrophysics
+* [SCAR ADMAP / Bedmap Antarctic Compilations](https://www.scar.org/science/admap/) -> geophysics
 
 ## Australia
 ### Geoscience Australia
@@ -1131,6 +1157,8 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
   * [Australian Borehole Stratigraphic Units](https://ecat.ga.gov.au/geonetwork/srv/eng/catalog.search#/metadata/147641) -> Compilation for groundwater of sedimentary units
  * [Geoscience Australia Geophysics thredds](https://dapds00.nci.org.au/thredds) -> OpendDAP and https access
  * [MORPH gdb](https://github.com/Neil-Symington/MORPH_gdb) -> Officer Musgrave drilling data
+* [Geoscience Australia Boreholes & AuScope NVCL HyLogger](https://portal.auscope.org.au/) -> drilling, petrophysics (WFS)
+* [Geoscience Australia NCI THREDDS Geophysics](https://thredds.nci.org.au/thredds/catalog/catalogs/iv65/catalog.html) -> geophysics (THREDDS)
 ### CSIRO
 * [Data Access Portal](https://data.csiro.au/)
 * [XT Exploration Toolkit](https://data.exploration.tools/)
@@ -1170,6 +1198,7 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [Geological Survey of Queensland](https://geoscience.data.qld.gov.au/)
 * [Geophysical Surveys](http://qldspatial.information.qld.gov.au/catalogue/custom/search.page?q=%22Airborne%20geophysical%20survey%20-%20Queensland%22)
 * [Drilling and geochemistry](https://geoscience.data.qld.gov.au/data/geochemistry/whole-of-queensland-geochemistry-databases)
+* [Queensland Exploration Permits & Mining Leases (MinesOnline / Spatial GIS)](https://www.business.qld.gov.au/industries/mining-energy-water/resources/geoscience-information/maps-imagery/minesonline) -> tenements (ARCGIS_REST)
 ### Western Australia
 * [GEOVIEW](https://geoview.dmp.wa.gov.au/geoview/?Viewer=GeoView) -> Western Australia Geological Survey
 * [DMIRS](https://dasc.dmirs.wa.gov.au/) -> DMIRS Data and Software Centre
@@ -1179,6 +1208,9 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
  * [Geochemistry](https://wamexgeochem.net.au/)
  * [Petroleum Wells with depths](https://wapims.dmp.wa.gov.au/WAPIMS/)
 * [data WA subset](https://catalogue.data.wa.gov.au/org/department-of-mines-industry-regulation-and-safety)
+* [Western Australia DMIRS MINEDEX Mines & Mineral Deposits](https://minedex.dmirs.wa.gov.au/) -> mineral deposits (ARCGIS)
+* [Western Australia GSWA / DMIRS MAGIX](https://magix.dmirs.wa.gov.au) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (WA_MAGIX)
+* [Western Australia WAMEX Mineral Exploration Reports](https://wamex.dmp.wa.gov.au) -> geophysics, petrophysics, exploration reports, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
 ## NSW
 * [MINVIEW](https://minview.geoscience.nsw.gov.au/) -> New South Wales Geological Survey
 * [DiGS](https://search.geoscience.nsw.gov.au/) -> Publications and Geotechnical collections
@@ -1189,69 +1221,111 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [Earth Resources](https://earthresources.vic.gov.au/geology-exploration/maps-reports-data)
   * [Geophysics](http://earthresources.efirst.com.au/categories.asp?cID=13)
 * [GeoVIC](https://earthresources.vic.gov.au/geology-exploration/maps-reports-data/geovic) -> Webmaps needs registration to be more useful
+* [Geological Survey of Victoria (GeoVic / DataVic Layer A + B)](https://discover.data.vic.gov.au/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
+* [Victoria OpenData GeoServer WFS (Geology Maps & 3D Models)](https://opendata.maps.vic.gov.au/geoserver/wfs) -> geology maps, 3d models, geochemistry (WFS)
 ## New Zealand
 * [Exploration Database](https://data.nzpam.govt.nz/GOLD/system/mainframe.asp) -> Online
 * [GERM](https://data.gns.cri.nz/germ/submitQuery.html) -> Geological Resource Map of New Zealand
 * [Geology](https://data.gns.cri.nz/geology/) -> Web Map
   * https://maps.gns.cri.nz/gns/wfs 
+* [GNS Science Petlab — National Rock & Whole-Rock Geochemistry Database](https://pet.gns.cri.nz/) -> geochemistry
+* [LINZ New Zealand 8m & National LiDAR 1m DEM](https://data.linz.govt.nz/) -> topography
+* [New Zealand GNS Science, data.govt.nz, Petlab & NZP&M Geodata Exploration Reports (Layer A + B)](https://geodata.nzpam.govt.nz/) -> geophysics, petrophysics, exploration reports, drilling, geochemistry, geology maps, mineral deposits
+### Fiji
+* [Fiji Mineral Resources Department (MRD) & Pacific Data Hub](https://www.mrd.gov.fj/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
+### New Caledonia
+* [New Caledonia DIMENC / GeoRep ArcGIS & data.gouv.nc](https://georep.nc/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
+### Pacific Islands
+* [Pacific Data Hub (SPC — Fiji, PNG, Tonga, Vanuatu, Solomon Is, Pacific)](https://pacificdata.org) -> geophysics (CKAN)
+### Papua New Guinea
+* [Papua New Guinea MRA Mining Cadastre Portal](https://portal.mra.gov.pg/) -> tenements
+* [Papua New Guinea Mineral Resources Authority (MRA)](https://mra.gov.pg/investment/geoscientificdata/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits
 
 ## South America
 ### Argentina
 * [SIGAM](https://sigam.segemar.gov.ar/wordpress) -> Argentina Geological Survey
  * [SIGAM](https://sigam.segemar.gov.ar/wordpress/geoservicios/)
+* [Argentina IGN MDE-Ar 30m National DEM](https://www.ign.gob.ar/NuestrasActividades/Geodesia/ModeloDigitalElevaciones/Mapa) -> topography (TIF)
+* [Argentina datos.gob.ar CKAN & SEGEMAR SIGAM](https://datos.gob.ar/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
 ### Bolivia
 * [SERGEOMIN IDE](http://ide.sergeomin.gob.bo/) -> Bolivia Geological Mining Service geospatial data
 ### Brazil
 * [CPRM](https://www.cprm.gov.br/en/Geology-53) -> Brazil Geological Survey
  * [Downloads](https://geosgb.cprm.gov.br/geosgb/downloads_en.html) -> Brazil Geological Survey Downloads
 * [Rigeo](https://rigeo.cprm.gov.br/) -> Institutional Repository of Geosciences
+* [Brazil ANM SIGMINE Mining Processes & Concessions](https://geo.anm.gov.br/) -> tenements (ZIP)
+* [Brazil SGB / CPRM RIGeo & GeoSGB Aerogeophysics](https://rigeo.sgb.gov.br) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (DSPACE)
+* [Brazil SGB/CPRM GeoSGB Mineral Resources, Geochemistry & Geology](https://geosgb.sgb.gov.br/) -> mineral deposits, geochemistry, geology maps (WFS)
 ### Chile
 * [Portalgeomin](https://portalgeomin.sernageomin.cl/)
+* [Chile datos.gob.cl Open Data Portal (SERNAGEOMIN & Mining)](https://datos.gob.cl/) -> mineral deposits, geology maps (CKAN)
+* [Chile SERNAGEOMIN Catastro de Concesiones Mineras](https://catastro.sernageomin.cl/) -> tenements
+* [Chile SERNAGEOMIN Geophysics (DSpace 7+)](https://repositorio.sernageomin.cl) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (DSPACE)
 ### Colombia
 * [Geportal](https://srvags.sgc.gov.co/JSViewer/Recursos_Minerales_Ingles/)
+* [Colombia ANM AnnA Minería — Mining Titles & Proposals](https://annamineria.anm.gov.co/) -> tenements
+* [Colombia Servicio Geológico Colombiano (SGC ArcGIS, DCAT & datos.gov.co)](https://datos.sgc.gov.co) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
 ### Ecuador
 * [IIGE Geoenergia](https://www.geoenergia.gob.ec/) -> Ecudaor energy institute geological, mineral and energy resources
 ### Mexico
 * [GeoInfo](https://www.sgm.gob.mx/GeoInfoMexGobMx/)
+* [Mexico INEGI Continuo de Elevaciones Mexicano (CEM 3.0 — 15m)](https://www.inegi.org.mx/app/geo2/elevacionesmex/) -> topography (TIF)
 ### Paraguay
 * [Geology of Paraguay](https://www.geologiadelparaguay.com.py/Mapas.htm)
 ### Peru
 * [Ingemmet GeoPROMINE](https://ingemmet-peru.maps.arcgis.com/apps/webappviewer/index.html?id=95abc980a2ad441191fde60d66266d2b) -> Geological Survey of Peru
  * [GeoMAPE](https://ingemmet-peru.maps.arcgis.com/apps/webappviewer/index.html?id=6581aa545eca4547acdc1fc7136f1fcd)
+* [Peru INGEMMET Repositorio Institucional (OAI-PMH)](https://repositorio.ingemmet.gob.pe/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (OAI_PMH)
 ### Uruguay
 * [Dimage](http://visualizadorgeominero.dinamige.gub.uy/DINAMIGE_mvc2/)
+* [Uruguay Open Data Portal (catalogodatos.gub.uy — MIEM/DINAMIGE)](https://catalogodatos.gub.uy/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
 
 ## Europe
 * [EGDI](https://www.europe-geology.eu/) -> European Geological Data Infrastructure Pan-European geological data portal with 800+ map layers including mineral occurrences and critical raw materials; OGC WFS/WMS services at https://www.europe-geology.eu/data-tools/
   * [WFS](https://data.geus.dk/egdi/wfs/help/?layers=egdi_mineraloccurr_base_metals)
   * [Promine](https://servicesvectoriels.atlas.gouv.qc.ca/IDS_SGM_WMS/service.svc/get) -> Quebec-Atlas-hosted WMS for ProMine European mineral occurrence data
 * [Inspire](https://inspire-geoportal.ec.europa.eu/) -> Inspire Geoportal
+* [Copernicus EU-DEM v1.1 (25m Pan-European DEM)](https://land.copernicus.eu/en/products/european-digital-elevation-model-eu-dem) -> topography (TIF)
+* [GEMAS — Geochemical Mapping of Agricultural and Grazing Land Soil of Europe](https://gemas.geolba.ac.at/) -> geochemistry (ZIP)
 
 ### Austria
 * [GeoSphere](https://data.hub.geosphere.at/) -> Austrian geological and geophysical open data hub with FAIR datasets; REST API available
 ### Belgium
 * [RBINS](https://www.naturalsciences.be/en/earth/geo-expertise/geological-survey-of-belgium) -> Royal Belgian Institute of Natural Sciences (RBINS) — geological maps, subsurface databases and mineral resource data for
+* [Belgium Flanders DOV (WFS/CSW), Wallonia ArcGIS & GSB](https://www.dov.vlaanderen.be/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
 ### Bulgaria
 * [Bulgarian Geological Institute](https://www.geology.bas.bg/) -> Bulgarian Academy of Sciences Geological Institute — geological databases, maps and mineral resources data
 ### Croatia
 * [Geoportal](https://www.hgi-cgs.hr/geoloske-karte/#) -> Croatia Geological Survey
 * [Geology](http://webgis.hgi-cgs.hr/gk300/default.aspx)
+* [Croatia data.gov.hr CKAN & NIPP Geoportal CSW (HGI-CGS)](https://geoportal.nipp.hr/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CSW)
 ### Czech Republic
 * [GS](http://www.geology.cz/extranet/mapy/mapy-online/mapove-aplikace) -> Czech Geological Survey
 * [GS (English)](https://www.geology.cz/extranet-eng/maps/online-maps/map-applications) -> Czech Geological Survey English version
+* [Czech Geological Survey (CGS ArcGIS & Micka CSW)](https://mapy.geology.cz/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
 ### Denmark
 * [Danish Subsurface Data](https://data.geus.dk/geusmap/?mapname=oil_and_gas&lang=en#baslay=&optlay=&extent=-1384000,5329054.6875,2426000,7120945.3125&layers=samba_wellbores,dkskaermkort&filter_0=txt_search.part%3D%26status.part%3D)
 ### Finland
 * [Minerals4EU](http://minerals4eu.brgm-rec.fr)
 * [GTK](https://www.gtk.fi/en/services/data-sets-and-online-services-geo-fi/) -> Geological Survey of Finland
  * [Geochemical Maps](http://weppi.gtk.fi/publ/foregsatlas/maps_table.php) -> pdf only!
+* [Finland NLS National Elevation Model (2m LiDAR DEM)](https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/elevation-model-2-m) -> topography (TIF)
+* [Geological Survey of Finland (GTK Hakku & ArcGIS)](https://hakku.gtk.fi) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
 ### France
 * [Infoterre](https://infoterre.brgm.fr/viewer/MainTileForward.do) -> French Geological Survey
+* [BRGM GeoServices OGC WFS (Geology, Boreholes, Mineral Occurrences)](https://geoservices.brgm.fr/geologie) -> geology maps, mineral deposits, drilling (WFS)
+* [France BRGM & data.gouv.fr Geophysics (InfoTerre / Minergies)](https://www.data.gouv.fr/fr/datasets/?q=geophysique) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
+* [France BRGM Référentiel Géologique de la France (RGF) & Stratigraphic Lexicon](https://rgf.brgm.fr/) -> geology maps
+* [France IGN RGE ALTI 1m & LiDAR HD Open DEM](https://geoservices.ign.fr/rgealti) -> topography (TIF)
 ### Germany
 * [Geoportal](https://geoportal.bgr.de/mapapps/resources/apps/geoportal/index.html?lang=en#/)
  * [Geomap](https://geoportal.bgr.de/mapapps/resources/apps/geoportal/index.html?lang=en#/geoviewer) -> M
  * [Atom](https://services.bgr.de/atomfeeds/service.xml) -> Atom data feed
  * [GDI](https://gst.bgr.de) -> 3D Models Germany
+* [GovData.de Federal & 16-State Open Geoscience CKAN](https://www.govdata.de/) -> geophysics, geology maps, drilling, mineral deposits (CKAN)
+* [Germany Federal BGR, LIAG FIS Geophysik & All 16 Bundesländer Surveys](https://www.fis-geophysik.de/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
+* [Germany BGR & State Surveys 3D Geological Models (TUNB / GeoMol)](https://www.bgr.bund.de/) -> 3d models
+* [Germany BGR LithoLex — Lithostratigraphic Lexicon of Germany](https://litholex.bgr.de/) -> geology maps
 ### Greece
 * [IGME Geoportal](https://www.igme.gr/en/) -> Greek Institute of Geology and Mineral Exploration — geological maps, mineral deposits, geochemistry and geophysics data portal; WMS/WFS at gis.igme.gr
 ### Hungary
@@ -1264,6 +1338,7 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [isde](https://isde.ie/geonetwork/srv/eng/catalog.search#/) -> Irish Spatial Data Exchange
 * [ISPRA Geological Survey](https://portalesgi.isprambiente.it/en/) -> Italian geological survey portal with geological maps, mineral resources, and OGC web services (WMS/WFS/WCS)
 * [DINOloket](https://www.dinoloket.nl/en/) -> Netherlands subsurface data portal with boreholes, geology, groundwater and mineral information (TNO); WFS/WMS services
+* [Ireland DECC Prospecting Licences & Mining Facilities GIS](https://www.gov.ie/en/organisation/department-of-the-environment-climate-and-communications/) -> tenements (SHP)
 ### Norway
 * [NGU](https://www.ngu.no/prospecting/) -> Norway Geological Survey
  * [database](https://aps.ngu.no) -> Mineral resources and stratigraphy lookups
@@ -1271,32 +1346,43 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
  * [API](https://www.kartverket.no/en/api-and-data)
  * [Geoporta](https://geo.ngu.no/geoscienceportalopen/search) -> Geophysics
 * [GEONORGE](https://geoportal.lneg.pt/umbraco/SiorminpPlugin/SiorminpApi/GetDetails?id=40) -> Data catalogue with download
+* [Geonorge National Spatial Data Catalogue (NGU 289 Datasets)](https://kartkatalog.geonorge.no/) -> geology maps, mineral deposits, drilling, 3d models (API)
+* [Norway Directorate of Mining (Dirmin) Extraction & Exploration Rights](https://www.dirmin.no/) -> tenements (WFS)
+* [Norway Kartverket Høydedata National 1m LiDAR DTM](https://hoydedata.no/) -> topography (TIF)
 ### Poland
  * [Geoportal](https://geoportal.pgi.gov.pl/portal/page/portal/PIGMainExtranet)
+* [Polish Geological Institute (PIG-PIB CBDG Geofizyka & dane.gov.pl)](https://geologia.pgi.gov.pl/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
 ### Portugal
 * [Geoportal](https://geoportal.lneg.pt/)
  * [Mineral Occurences](https://geoportal.lneg.pt/umbraco/SiorminpPlugin/SiorminpApi/GetDetails?id=2200)
+* [Portugal dados.gov.pt & SNIG CSW (LNEG Geophysics)](https://dados.gov.pt/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (CSW)
 ### Romania
 * [IGR](https://geoportal.igr.ro/viewminres) -> Romania Geological Survey
  * [Mineral Resources](https://geoportal.igr.ro/viewminres)
+* [Romania Open Data Portal (data.gov.ro CKAN — IGR)](https://data.gov.ro/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
 ### Russia
 * [Russian Geological Research Institute](https://www.vsegei.ru/en/) -> Inaccessible currently
 * [RGU](https://rfgf.ru/map/) -> GIS project of deposits
 ### Serbia
 * [Geological Survey of Serbia](https://www.gs.gov.rs/) -> Serbia Geological Survey — geological maps, mineral deposits database and geohazard data
+* [Serbia Geological Survey GeoLISS ArcGIS & data.gov.rs](https://geoliss.mre.gov.rs/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
 ### Slovakia
 * [Data Catalogue](https://apl.geology.sk/mapportal/#/aplikacie/3/)
 * [Geoportapi api](https://apl.geology.sk/geoportal/#searchPanel)
 ### Slovenia
 * [Data Catalogue](https://egeologija.si/geonetwork/srv/eng/catalog.search#/)
+* [Slovenia Open Data Portal (podatki.gov.si CKAN — GeoZS)](https://podatki.gov.si/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
 ### Spain
 * [IGME](http://info.igme.es/catalogo/catalog.aspx?catalog=2&shfo=false&shdt=false&master=infoigme&lang=spa&types=4) -> Spanish Geological Survey
+* [Spain IGN / CNIG MDT02 (2m LiDAR DEM)](https://centrodedescargas.cnig.es/) -> topography (TIF)
 ### Sweden
 * [SGU](https://www.sgu.se/en/products/geological-data/use-data-from-sgu/) -> Swedish Geological Survey
+* [Sweden Lantmäteriet Open Elevation Grid (1m / 50m DEM)](https://www.lantmateriet.se/en/geodata/geodata-products/) -> topography (TIF)
 ### Switzerland
 * [Swisstopo Geology Data](https://www.swisstopo.admin.ch/en/geodata/geology.html) -> Federal Office of Topography geology datasets — national geological maps, boreholes, tectonics and mineral resources open data; STAC API at https://data.geo.admin.ch/api/stac/v1/
 ### Ukraine
 * [Mineral Resources](https://eng.minerals-ua.info/)
+* [Ukraine Open Data Portal (data.gov.ua CKAN — Geoinform)](https://data.gov.ua/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
 
 
 ### United Kingdom
@@ -1307,6 +1393,27 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [OS Data Hub British Geology](https://osdatahub.os.uk/downloads/open)
   * [Geology 625](https://osdatahub.os.uk/downloads/open/BGS_Geology_625k)
 * [Mineral Potential](https://www2.bgs.ac.uk/mineralsuk/exploration/potential/mrp.html) -> BGS mineral potential mapper
+* [British Geological Survey (BGS) / data.gov.uk, UKOGL & GSNI Tellus NI](https://www.data.gov.uk/search?query=geophysics) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
+* [UK Crown Estate Mines Royal Licences & BGS BritPits Active Mines/Quarries](https://www.thecrownestate.co.uk/) -> tenements
+* [UK DEFRA / Environment Agency National LiDAR Composite (1m)](https://environment.data.gov.uk/survey) -> topography (COG)
+### Estonia
+* [Estonia Geological Survey (EGT) & Maa-amet GeoServer](https://geoportaal.maaamet.ee/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
+### Greenland
+* [GEUS Greenland Airborne Geophysics](https://dataverse.geus.dk) -> geophysics, petrophysics
+### Iceland
+* [Iceland National Land Survey (LMÍ Gatt CSW) & ÍSOR](https://gatt.lmi.is/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (CSW)
+### Italy
+* [dati.gov.it National Open Data Portal (ISPRA Geology & Boreholes)](https://www.dati.gov.it/) -> geology maps, mineral deposits, drilling (CKAN)
+* [Italy ViDEPI (Public Hydrocarbon Seismic & Exploration Wells) & ISPRA/INGV](https://www.videpi.com/videpi/videpi.asp) -> geophysics, petrophysics, exploration reports, drilling, geochemistry, geology maps, mineral deposits
+### Latvia
+* [Latvia Open Data Portal (data.gov.lv CKAN — LEGMC)](https://data.gov.lv/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
+### Lithuania
+* [Lithuania Geological Survey (LGT) via geoportal.lt CSW](https://www.geoportal.lt/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CSW)
+### Montenegro
+* [Montenegro Geological Survey (Zavod za geološka istraživanja) & NCEI](https://www.geozavod.co.me/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits
+### Netherlands
+* [data.overheid.nl & Nationaal Georegister (TNO BRO / DINO / 3D Models)](https://data.overheid.nl/) -> geology maps, drilling, 3d models (CKAN)
+* [Netherlands TNO DINOloket, NLOG, data.overheid.nl & Nationaal Georegister](https://www.nlog.nl/en/data) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (GEONETWORK)
 
 
  
@@ -1341,6 +1448,20 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [Northwest Territories](https://app.nwtgeoscience.ca/)
  * [Mineral Tenure](https://www.maps.geomatics.gov.nt.ca/)
 * [Nunavut Geoscience](https://nunavutgeoscience.ca/apps/showing/showQuery.php)
+* [BC OpenMaps GeoServer WFS (MINFILE, Bedrock, Mineral Tenures)](https://openmaps.gov.bc.ca/geo/pub/wfs?service=WFS&request=GetCapabilities) -> geology maps, tenements, mineral deposits, drilling (WFS)
+* [British Columbia MINFILE Mineral Occurrences](https://minfile.gov.bc.ca/) -> mineral deposits
+* [British Columbia Mineral Titles Online (MTO) Claims & Leases WFS](https://www.mtonline.gov.bc.ca/) -> tenements (WFS)
+* [Manitoba Open Data Hub & iMaQs Mineral Assessment Reports](https://geoportal.gov.mb.ca/) -> geophysics, petrophysics, exploration reports, drilling, geochemistry, geology maps, mineral deposits
+* [Canada NRCan Earth Observation Data Management System (EODMS — RADARSAT / RCM / Optical)](https://www.eodms-sgdot.nrcan-rncan.gc.ca/) -> remote sensing
+* [NRCan / GSC Lexicon of Canadian Geological Names (WEBLEX Canada)](https://weblex.nrcan.gc.ca/) -> geology maps
+* [New Brunswick DNR Geological Surveys & Assessment Reports (ParisWeb Layer A + B)](https://dnr-mrn.gnb.ca/ParisWeb/AssessmentReportSearch.aspx) -> geophysics, petrophysics, exploration reports, drilling, geochemistry, geology maps, mineral deposits
+* [Newfoundland & Labrador Geological Survey (GeoAtlas / GeoFiles)](https://www.gov.nl.ca/em/mines/geoscience/) -> geophysics, exploration reports, drilling, geochemistry, geology maps, mineral deposits
+* [Northwest Territories Geological Survey (NTGS / GNWT ArcGIS & Open Canada NWT)](https://www.nwtgeoscience.ca/our-data-and-searching-tools) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
+* [Ontario GeoHub Open Spatial Data Portal](https://geohub.lio.gov.on.ca/) -> geology maps, mineral deposits, drilling (ARCGIS_HUB)
+* [Prince Edward Island Open Data Portal](https://www.princeedwardisland.ca/en/information/environment-energy-and-climate-action/geology-and-oil-and-gas) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
+* [Données Québec Open Data Portal (MERN / SIGEOM)](https://www.donneesquebec.ca/) -> geology maps, drilling, geochronology, prospectivity (CKAN)
+* [Quebec GESTIM Mining Titles (Shapefile / GeoPackage)](https://gestim.mines.gouv.qc.ca/) -> tenements (ZIP)
+* [Saskatchewan Geological Survey (GeoDS / SMAD / GeoAtlas)](https://geoscience-data-system.saskatchewan.ca/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
 ### USA
 * [USGS](https://www.sciencebase.gov/catalog/item/5888bf4fe4b05ccb964bab9d) -> Map database
  * [MRDS](https://mrdata.usgs.gov/mrds/) -> Mineral Resources Data Systems
@@ -1350,6 +1471,17 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
  * [Alaska](https://pubs.er.usgs.gov/publication/sim3340)
 * [ReSci](https://www.sciencebase.gov/catalog/item/4f4e4760e4b07f02db47dfb4) -> Registry of Scientific Collections of the National Geological and Geophysical Data Preservation Program
 * [Michigan](https://geo.btaa.org/)
+* [US State Geological Surveys & Open Data Portals (44/52 Directly Harvested, 52/52 Audited)](https://www.stategeologists.org/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
+* [Kentucky Geological Survey (KGS ArcGIS)](https://www.uky.edu/KGS/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
+* [Michigan EGLE / Michigan Geological Survey Open Data](https://gis-michigan.opendata.arcgis.com/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
+* [US State Exploration Open-File, Seismic & Core Archives (Layer B)](https://my.usgs.gov/crcwc/) -> geophysics, petrophysics, exploration reports, drilling, geochemistry, geology maps, mineral deposits
+* [NASA / USGS AVIRIS-NG & GEMx Airborne Hyperspectral Surveys](https://avirisng.jpl.nasa.gov/dataportal/) -> remote sensing (ENVI_BIL)
+* [US BLM Mineral & Land Records System (MLRS) Mining Claims](https://mlrs.blm.gov/) -> tenements (ARCGIS_REST)
+* [USGS 3D Elevation Program (3DEP)](https://www.usgs.gov/3d-elevation-program) -> topography
+* [Nevada Bureau of Mines & Geology (NBMG Open Data)](https://data-nbmg.opendata.arcgis.com/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
+* [Oregon Department of Geology & Mineral Industries (DOGAMI)](https://www.oregon.gov/dogami/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
+### Central America & Caribbean
+* [Central America & Caribbean National Geoscience Portals & NOAA NCEI (17/24 NA Countries)](https://www.geologia.go.cr/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits
 ## Africa
 * [Cadastre](https://landadmin.trimble.com/cadastre-portals/)
 * [Hydrogeology](https://ggis.un-igrac.org/maps/1900) -> Hydrogeology and geology from groundwater atlas
@@ -1368,6 +1500,16 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [SIGM](http://41.224.38.194:8080/SIGM/pages/geocatalogue/geocatalogue.xhtml) -> Tunisia Geology and Mining
 * [Zambia](https://portals.landfolio.com/zambia/) -> Zambia tenements here
   * [Kobold geophysics grids](https://www.kaggle.com/code/tylerhowe/regridded-kobold-zambia-data)
+* [OpenAfrica Pan-African Geoscience & Subsurface Open Data (CKAN)](https://open.africa/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
+* [Botswana Geoscience Institute (BGI)](https://www.bgi.org.bw) -> geophysics, drilling, geochemistry, geology maps, mineral deposits
+* [Ghana Minerals Commission Online Mining Cadastre](https://ghana.revenuedev.org/) -> tenements
+* [Kenya National Mining Cadastre Portal](https://portal.miningcadastre.go.ke/) -> tenements
+* [Digital Earth Africa — Continental Landsat & Sentinel-2 Geomedian Composites](https://www.digitalearthafrica.org/) -> remote sensing (STAC_API)
+* [Geological Survey of Namibia (GSN / Earth Data Namibia)](https://www.mme.gov.na/edn) -> geophysics, drilling, geochemistry, geology maps, mineral deposits
+* [South Africa CGS SAMINDABA Mineral Deposits & 1:1M Geology](https://www.geoscience.org.za/) -> mineral deposits, geology maps, geochemistry
+* [South Africa DMRE SAMRAD Mining & Prospecting Rights Cadastre](https://www.samradonline.co.za/) -> tenements
+* [South Africa NGI SUDEM / 25m National DEM](https://www.ngi.gov.za/) -> topography (TIF)
+* [Tanzania Mining Commission Cadastre Portal](https://portal.madini.go.tz/) -> tenements
 ## Asia
 ### ASEAN
 * [Mineral Occurrences](https://geohazards-info.gsj.jp/main/)
@@ -1375,19 +1517,36 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [Geoscientific Data](http://dcc.ngac.org.cn/en?ssoguid=d7b8fe124bdf4f02b0f0b63bde4db79b)
 * [Mineral Occurrences](http://dcc.cgs.gov.cn/cn/geologicalData/details/doi/10.23650/data.A.2019.NGA120157.K1.1.1.V1)
  * [National Mineral Deposit Database](http://dcc.ngac.org.cn/en//geologicalData/details/doi/10.23650/data.C.2018.NGA120770.K1.1.1.V1)
+* [China CGS Regional Geochemistry National Reconnaissance (RGNR) & NGAC](https://geocloud.cgs.gov.cn/) -> geochemistry
 ### Indonesia
 * [Sedimentary Basins](https://geology.esdm.go.id/geomigas/)
+* [Indonesia ESDM MODI / MOMI Mining Concessions (IUP / Kontrak Karya)](https://momi.minerba.esdm.go.id/) -> tenements
 ### India
 * [Bhukosh](https://bhukosh.gsi.gov.in/Bhukosh/Public) -> India Geological Survey
  * Note Rajasthan geology doesn't work except piecemeal which is painful - if you want it, let me 
+* [India ISRO Bhuvan CartoDEM (30m National DEM)](https://bhuvan-app3.nrsc.gov.in/data/download/index.php) -> topography (TIF)
 ### Japan
 * [IGG Data] (https://unit.aist.go.jp/igg/en/database/index.html)
+* [Geological Survey of Japan (GSJ / AIST Geophysics & PROCK)](https://gbank.gsj.jp/geophysics/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
+* [Japan GSI Fundamental Geospatial Data 5m / 10m DEM](https://fgd.gsi.go.jp/download/menu.php) -> topography (XML_DEM)
+* [Japan GSJ 3D Subsurface Geological Models (Kanto / Urban & Volcanic Basins)](https://www.gsj.jp/en/) -> 3d models
+* [Japan METI / JAXA ASTER GDS & ALOS PALSAR Global Mosaics](https://www.eorc.jaxa.jp/ALOS/en/dataset/fnf_e.htm) -> remote sensing
 ### Korea
 * [geoporta](http://data.kigam.re.kr/search)
+* [South Korea KIGAM National Geochemical Atlas (Stream Sediments)](https://mgeo.kigam.re.kr/) -> geochemistry
 ### Saudi Arabia
 * [National Geological Database Portal](https://ngdp.sgs.gov.sa/ngp/) 
 ### Thailand
 * [GIS Portal](https://gis.dmr.go.th/DMR-GIS/gis)
+### Israel
+* [Israel Open Data Portal (data.gov.il CKAN — GSI)](https://data.gov.il/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits (CKAN)
+### Kazakhstan
+* [Kazakhstan Unified Subsoil Use Cadastre (minerals.e-qazyna.kz)](https://minerals.e-qazyna.kz/) -> tenements
+### Mongolia
+* [Mongolia MRPAM Mining & Exploration Licence Cadastre](https://cmcs.mrpam.gov.mn/) -> tenements
+### Turkey
+* [Turkey MTA Earth Sciences Map Viewer & Archive (Yerbilimleri)](https://yerbilimleri.mta.gov.tr/) -> geophysics, geology maps, mineral deposits
+* [Turkey MAPEG Mining Rights & Licences Cadastre](https://www.mapeg.gov.tr/) -> tenements
 ## Other
 ### Geology
 * [StratDB](https://sil.usask.ca/stratdb-data-compilation.php)
