@@ -1480,6 +1480,8 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [USGS 3D Elevation Program (3DEP)](https://www.usgs.gov/3d-elevation-program) -> topography
 * [Nevada Bureau of Mines & Geology (NBMG Open Data)](https://data-nbmg.opendata.arcgis.com/) -> geophysics, petrophysics, drilling, geochemistry, geology maps, mineral deposits
 * [Oregon Department of Geology & Mineral Industries (DOGAMI)](https://www.oregon.gov/dogami/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits (ARCGIS)
+* [Utah FORGE (Frontier Observatory for Research in Geothermal Energy)](https://utahforge.com/) -> deep crystalline-rock drilling & wireline logs (wells 16A/16B/58-32/56-32/68-32/78-32), core petrophysics, 3D Earth models, geochemistry, geochronology & microseismic (383+ public datasets via OpenEI GDR)
+* [DOE NETL Energy Data eXchange (EDX)](https://edx.netl.doe.gov/) -> critical minerals, rare earths, geochemistry, boreholes, petrophysics & 3D geological models (CKAN)
 ### Central America & Caribbean
 * [Central America & Caribbean National Geoscience Portals & NOAA NCEI (17/24 NA Countries)](https://www.geologia.go.cr/) -> geophysics, drilling, geochemistry, geology maps, mineral deposits
 ## Africa
