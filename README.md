@@ -1118,6 +1118,7 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
 * [Public-Mineral-Exploration-Data](https://github.com/RichardScottOZ/Public-Mineral-Exploration-Data) -> Unified 13-domain global mineral exploration catalog (163 portals, 227k+ curated rows across geophysics, geology maps, drilling, geochemistry, geochronology, deposits, 3D models, tenements & prospectivity)
 * [ASI PRISMA Hyperspectral Mission (30m VNIR-SWIR)](https://prisma.asi.it/) -> remote sensing (HDF5)
 * [AusGeochem / Lithodat Open Geochemistry & Geochronology Platform](https://www.ausgeochem.org/) -> geochemistry (REST_API)
+* [AuScope EarthBank (formerly AusGeochem — powered by Lithodat / LithoSurfer)](https://www.earthbank.au/) -> open cloud platform for U-Pb, Ar-Ar, fission-track, (U-Th)/He thermochronology, Lu-Hf/Sm-Nd isotopes & whole-rock geochemistry (73+ DataCite DOI packages `10.58024/*` incl. OSNACA + 4,894 IGSN samples; [Lithodat](https://www.lithodat.com/))
 * [Copernicus GLO-30 / GLO-90 Global Digital Elevation Model](https://dataspace.copernicus.eu/) -> topography
 * [DLR EnMAP Hyperspectral Satellite Mission (30m VNIR-SWIR)](https://www.enmap.org/) -> remote sensing (TIF)
 * [EarthChem Portal / GEOROC / PetDB Global Geochemistry](https://portal.earthchem.org) -> geochemistry (REST_API)
