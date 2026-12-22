@@ -1579,6 +1579,7 @@ geometries
 * [geoh5 bridge](https://github.com/RichardScottOZ/geoh5-bridge)
 * [Geophysics Data Reverse Engineering](https://github.com/RichardScottOZ/geophysics-data-reverse-engineering) -> framework for analysing and reverse engineering legacy binary geophysics data formats
 * [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
+* [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
 * [PDF Miner](https://github.com/euske/pdfminer)
 * [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
 
