@@ -1849,7 +1849,8 @@ geometries
    
 ### Gridding
 * [GMT](https://github.com/GenericMappingTools/gmt)
-  * [PyGMT](https://www.pygmt.org/latest/)
+  * [PyGMT](https://www.pygmt.org/latest/)  
+    * [paper](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GC013105)
 * [Grid_aeromag](https://github.com/rmorel/grid-aeromag) -> Brazilian gridding example
 * [pyinterp](https://github.com/CNES/pangeo-pyinterp/tree/master) -> Multidimensional gridding via Boost
 * [Pseudogravity](http://www.cpgg.ufba.br/sato/cursos/geo542/all.f) -> From Blakely, 95
