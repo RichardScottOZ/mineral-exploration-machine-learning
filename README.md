@@ -32,6 +32,7 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [DeepWiki](https://github.com/AsyncFuncAI/deepwiki-open) -> automagic wiki style analysis of a repo via llm
 
 # Frameworks
+* [GeoML](https://github.com/italo-goncalves/geoML) -> Machine learning models specialized in spatial interpolation and smoothing with calibrated confidence intervals with Tensorflow and PyVista export
 * [UNCOVER-ML Framework](https://github.com/RichardScottOZ/uncover-ml)
   * [Geo-Wavelets](https://github.com/RichardScottOZ/geo-wavelets)
   * [ML-Preprocessing](https://github.com/GeoscienceAustralia/ML-preprocessing)
@@ -134,7 +135,6 @@ Suggestions welcome: open a discussion, issue or pull request.
 	* [paper](https://www.sciencedirect.com/science/article/pii/S1342937X24002727)  -> Porphyry-type mineral prospectivity mapping with imbalanced data via prior geological transfer learning
 * [Probabilistic mineral prospectivity modelling with TAGI, BNN, and MC dropout](https://github.com/Laish93/probabilistic_mpm)
   * [paper](https://www.sciencedirect.com/science/article/pii/S2590197426000169) -> Tractable approximate Gaussian inference for interpretable mineral prospectivity modelling
-
 ### USA
 * [mpm-nevada-great-basin](https://github.com/Kazinage/mpm-nevada-great-basin) -> workflow for mineral prospectivity mapping (MPM) of Au and Ag in the Nevada Great Basin
 
