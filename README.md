@@ -135,6 +135,9 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [Probabilistic mineral prospectivity modelling with TAGI, BNN, and MC dropout](https://github.com/Laish93/probabilistic_mpm)
   * [paper](https://www.sciencedirect.com/science/article/pii/S2590197426000169) -> Tractable approximate Gaussian inference for interpretable mineral prospectivity modelling
 
+### USA
+* [mpm-nevada-great-basin](https://github.com/Kazinage/mpm-nevada-great-basin) -> workflow for mineral prospectivity mapping (MPM) of Au and Ag in the Nevada Great Basin
+
 ## South America
 * [Machine learning to classify ore deposits from tectonomagmatic properties](https://github.com/intelligent-exploration/mineralexplorationcourse/tree/master/Week10)
 ## Brazil
@@ -400,7 +403,7 @@ Suggestions welcome: open a discussion, issue or pull request.
 - [Gravity Geophysics](https://github.com/JuliaGeophysics/GravityGeophysics.jl) -> Julia package for 3D gravity forward modeling and analysis with UBC-GIF format support
  
 ### Magnetics
-* [High-resolution aeromagnetic map through Adapted-SRGAN](https://github.com/MBS1984/Adapted-SRGAN)
+* [High-resolution aeromagnetic map through Adapted-SRGAN](https://github.com/MBS1984/Adapted-SRGAN)geoph
 	* [paper](https://www.sciencedirect.com/science/article/pii/S0098300423000675)
 * [MagImage2Geo3D](https://github.com/neu-gjt/MagImage2Geo3D)
 	* [paper](https://www.researchgate.net/publication/348697645_3D_geological_structure_inversion_from_Noddy-generated_magnetic_data_using_deep_learning_methods)
