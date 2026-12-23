@@ -1744,6 +1744,7 @@ geometries
 * [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
 * [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
 * [PDF Miner](https://github.com/euske/pdfminer)
+* [pysrread](https://github.com/RichardScottOZ/pysrread) -> Surpac data format conversions
 * [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
 
 ### Datamine
