@@ -32,49 +32,53 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [DeepWiki](https://github.com/AsyncFuncAI/deepwiki-open) -> automagic wiki style analysis of a repo via llm
 
 # Frameworks
-* [GeoML](https://github.com/italo-goncalves/geoML) -> Machine learning models specialized in spatial interpolation and smoothing with calibrated confidence intervals with Tensorflow and PyVista export
-* [UNCOVER-ML Framework](https://github.com/RichardScottOZ/uncover-ml)
-  * [Geo-Wavelets](https://github.com/RichardScottOZ/geo-wavelets)
-  * [ML-Preprocessing](https://github.com/GeoscienceAustralia/ML-preprocessing)
-  * [Landshark](https://github.com/data61/landshark) -> Large-scale spatial inference with tensorflow
-  * [GIS ML Workflow](https://github.com/sheecegardezi/GIS-ML-Workflow)
+* [AIDE: Artificial Intelligence for Disentangling Extremes](https://github.com/RichardScottOZ/AIDE?tab=readme-ov-file)
+	* [paper](https://www.researchgate.net/profile/Miguel-Angel-Fernandez-Torres/publication/381917888_The_AIDE_Toolbox_Artificial_intelligence_for_disentangling_extreme_events/links/66846648714e0b03153f38ae/The-AIDE-Toolbox-Artificial-intelligence-for-disentangling-extreme-events.pdf)
+* [CoreJepa](https://github.com/galilai-group/lejepa) - LeJea for Remote Sensing
+  * [HuggingFace](https://huggingface.co/gajeshladhar/core-jepa)
+
 * [EIS Toolkit](https://github.com/GispoCoding/eis_toolkit/tree/master) -> Python library for mineral prospectivity mapping from EIS Horizon EU Project
+
+* [ExPloRA](https://github.com/samar-khanna/ExPLoRA) -> ExPLoRA: Parameter-Efficient Extended Pre-training to Adapt Vision Transformers under Domain Shifts
+	* [Website](https://www.samarkhanna.com/ExPLoRA/)
+	* [paper](https://arxiv.org/abs/2406.10973)
+
+* [geodl](https://eartharxiv.org/repository/view/7417/)  
+* [Geo Deep Learning](https://github.com/RichardScottOZ/geo-deep-learning) -> Simple deep learning framework based on RGB
+
+* [GeoML](https://github.com/italo-goncalves/geoML) -> Machine learning models specialized in spatial interpolation and smoothing with calibrated confidence intervals with Tensorflow and PyVista export
+* [GeoStat Framework](https://github.com/GeoStat-Framework) -> Group of repositories with kriging and other
+* [Perceiver](https://github.com/RichardScottOZ/deepmind-research/tree/master/perceiver)
+  * [perceiver pytorch](https://github.com/RichardScottOZ/perceiver-pytorch) 
+* [Senseiver](https://github.com/je-santos/DOI4Senseiver/tree/v1.0.0) -> Development of the Senseiver for efficient field reconstruction from sparse observations
+  * [paper](https://www.nature.com/articles/s42256-023-00746-x)
+    * [Zenodo](https://zenodo.org/records/8364148)
+ * [pyClusterwise](https://pypi.org/project/pyClusterWise/)
+  * [paper] -> https://www.sciencedirect.com/science/article/pii/S0169136825001519?via%3Dihub -> Clustering in geo-data science: Navigating uncertainty to select the most reliable method
 * [PySpatialML](https://github.com/RichardScottOZ/Pyspatialml) -> Library that facilitates prediction and handling for raster machine learning automatically to geotiff, etc.
-* [DARPA Criticalmaas](https://github.com/DARPA-CRITICALMAAS)
-  * [competition info](file:///C:/Users/rscott/Downloads/DARPA-PA-22-02-01.pdf)
-  * [uncharted T1](https://github.com/DARPA-CRITICALMAAS/uncharted-ta1) ->  Automated feature extraction and georeferencing of geologic maps
-  * [paper](www.sciencedirect.com/science/article/pii/S2590197425000564) -> Extracting data from maps: Lessons learned from the artificial intelligence for critical mineral 
-  assessment competition
-  * [training data](https://data.usgs.gov/datacatalog/data/USGS:63a100d6d34e0de3a1f2794f)
-  * [QueryPlot](https://github.com/DARPA-CRITICALMAAS/sri-ta2-mappable-criteria) - Generating mineral evidence maps from geological queries
-    * [paper](https://arxiv.org/abs/2602.17784) - Generating mineral evidence maps from geological queriesGenerating mineral evidence maps from geological queries
+
 * [scikit-map](https://github.com/scikit-map/scikit-map/tree/master)
 * [TorchGeo](https://github.com/microsoft/torchgeo) -> Pytorch library for remote sensing style models
  * [terratorch](https://github.com/IBM/terratorch) -> Flexible fine-tuning framework for Geospatial Foundation Models
   * [TorchSpatial](https://github.com/seai-lab/TorchSpatial)
 	* [paper](https://arxiv.org/abs/2406.15658)
 * [torch-harmonics](https://github.com/NVIDIA/torch-harmonics) -> Differentiable signal processing on the sphere for PyTorch
-* [geodl](https://eartharxiv.org/repository/view/7417/)  
-* [Geo Deep Learning](https://github.com/RichardScottOZ/geo-deep-learning) -> Simple deep learning framework based on RGB
-* [AIDE: Artificial Intelligence for Disentangling Extremes](https://github.com/RichardScottOZ/AIDE?tab=readme-ov-file)
-	* [paper](https://www.researchgate.net/profile/Miguel-Angel-Fernandez-Torres/publication/381917888_The_AIDE_Toolbox_Artificial_intelligence_for_disentangling_extreme_events/links/66846648714e0b03153f38ae/The-AIDE-Toolbox-Artificial-intelligence-for-disentangling-extreme-events.pdf)
-* [ExPloRA](https://github.com/samar-khanna/ExPLoRA) -> ExPLoRA: Parameter-Efficient Extended Pre-training to Adapt Vision Transformers under Domain Shifts
-	* [Website](https://www.samarkhanna.com/ExPLoRA/)
-	* [paper](https://arxiv.org/abs/2406.10973)
 * [truly spatial random forest](https://github.com/RichardScottOZ/truly-spatial-random-forest)
   * [paper](https://www.researchgate.net/publication/353253570_A_Truly_Spatial_Random_Forests_Algorithm_for_Geoscience_Data_Analysis_and_Modelling)
 
- * [pyClusterwise](https://pypi.org/project/pyClusterWise/)
-  * [paper] -> https://www.sciencedirect.com/science/article/pii/S0169136825001519?via%3Dihub -> Clustering in geo-data science: Navigating uncertainty to select the most reliable method
-* [GeoStat Framework](https://github.com/GeoStat-Framework) -> Group of repositories with kriging and other
-* [CoreJepa](https://github.com/galilai-group/lejepa) - LeJea for Remote Sensing
-  * [HuggingFace](https://huggingface.co/gajeshladhar/core-jepa)
-* [Perceiver](https://github.com/RichardScottOZ/deepmind-research/tree/master/perceiver)
-  * [perceiver pytorch](https://github.com/RichardScottOZ/perceiver-pytorch) 
-* [Senseiver](https://github.com/je-santos/DOI4Senseiver/tree/v1.0.0) -> Development of the Senseiver for efficient field reconstruction from sparse observations
-  * [paper](https://www.nature.com/articles/s42256-023-00746-x)
-    * [Zenodo](https://zenodo.org/records/8364148)
-    *
+* [UNCOVER-ML Framework](https://github.com/RichardScottOZ/uncover-ml)
+  * [Geo-Wavelets](https://github.com/RichardScottOZ/geo-wavelets)
+  * [ML-Preprocessing](https://github.com/GeoscienceAustralia/ML-preprocessing)
+  * [Landshark](https://github.com/data61/landshark) -> Large-scale spatial inference with tensorflow
+  * [GIS ML Workflow](https://github.com/sheecegardezi/GIS-ML-Workflow)
+* [DARPA Criticalmaas](https://github.com/DARPA-CRITICALMAAS)
+  * [competition info](file:///C:/Users/rscott/Downloads/DARPA-PA-22-02-01.pdf)
+  * [uncharted T1](https://github.com/DARPA-CRITICALMAAS/uncharted-ta1) ->  Automated feature extraction and georeferencing of geologic maps
+  * [paper](www.sciencedirect.com/science/article/pii/S2590197425000564) -> Extracting data from maps: Lessons learned from the artificial intelligence for critical mineral assessment competition
+  * [training data](https://data.usgs.gov/datacatalog/data/USGS:63a100d6d34e0de3a1f2794f)
+  * [QueryPlot](https://github.com/DARPA-CRITICALMAAS/sri-ta2-mappable-criteria) - Generating mineral evidence maps from geological queries
+    * [paper](https://arxiv.org/abs/2602.17784) - Generating mineral evidence maps from geological queriesGenerating mineral evidence maps from geological queries
+  
 ## R
 * [CAST](https://github.com/RichardScottOZ/CAST) -> Caret Applications for Spatio-Temporal models
 * [geodl](https://github.com/maxwell-geospatial/geodl) -> semantic segmentation of geospatial data using convolutional neural network-based deep learning
