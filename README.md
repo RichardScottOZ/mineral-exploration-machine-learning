@@ -448,6 +448,8 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
 * [Machine Learning Zircon Trace Element Tool to Predict Porphyry Deposit Type and Resource Size](https://github.com/ZihaoWen123/PDT_PCR_PMR/tree/v0.01	)
 	* [zenodo archive](https://zenodo.org/records/10292176)
 	* [paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024JH000180)
+* [geochemad](https://github.com/yihaoding/geochemad)
+  * [paper](- https://arxiv.org/pdf/2603.13068v1 -> Benchmarking Unsupervised Geochemical Anomaly Detection for Mineral Exploration 
 * [geology_class0](https://github.com/ZihaoWen123/geology_class) -> A machine learning approach to discrimination of igneous rocks and ore deposits by zircon trace elements 
 	* [paper](https://www.degruyter.com/document/doi/10.2138/am-2022-8899/html)
 	* [Demo application](http://60.205.170.161:8001/)
@@ -3119,7 +3121,6 @@ The below are a collection of works from when I was doing a review
 - https://www.researchgate.net/publication/373758047_Decision-making_within_geochemical_exploration_data_based_on_spatial_uncertainty_-A_new_insight_and_a_futuristic_review
 - https://www.researchgate.net/publication/331505001_Deep_learning_and_its_application_in_geochemical_mapping
 - https://www.researchgate.net/publication/380262759_Factor_analysis_in_residual_soils_of_the_Iberian_Pyrite_Belt_Spain_Comparison_between_raw_data_log_transformation_data_and_compositional_data [UNSEEN]
-- https://arxiv.org/pdf/2603.13068v1 -> GeochemAD: Benchmarking Unsupervised Geochemical Anomaly Detection for Mineral Exploration 
 - https://www.researchgate.net/publication/272091723_Geochemical_characteristics_of_mineral_deposits_Implications_for_ore_genesis
 - https://www.researchgate.net/publication/257189047_Geochemical_mineralization_probability_index_GMPI_A_new_approach_to_generate_enhanced_stream_sediment_geochemical_evidential_map_for_increasing_probability_of_success_in_mineral_potential_mapping
 - https://www.researchgate.net/publication/333497470_Integration_of_auto-encoder_network_with_density-based_spatial_clustering_for_geochemical_anomaly_detection_for_mineral_exploration
