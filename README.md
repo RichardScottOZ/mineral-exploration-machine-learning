@@ -259,6 +259,8 @@ Suggestions welcome: open a discussion, issue or pull request.
 	* [paper](https://www.sciencedirect.com/science/article/abs/pii/S0098300423002157?via%3Dihub)
 * [SCB-Net](https://github.com/victsnet/SCB-Net) -> Lithological mapping using Spatially Constrained Bayesian Network
   * [paper](https://www.sciencedirect.com/science/article/pii/S0098300425001141?via%3Dihub)
+* [well-log-lithology-classification](https://github.com/uai-ufmg/well-log-lithology-classification) -> Reproducible ML/DL benchmark codebase evaluated on FORCE and Geolink well-log lithology datasets [simple and deep learning]
+  * [paper](https://link.springer.com/article/10.1007/s11004-026-10300-1) -> Lithology Classification Based on Well Log Data: A Benchmark for Machine Learning Models
 
 ## Mineralogy
 * [hywiz][(https://github.com/samthiele/hywiz/tree/v0.15)] - Predicting Mineralogy with Hyperspectral Data: A Benchmark Dataset and Machine Learning Framework to Enable Hyperspectral Geometallurgy 
