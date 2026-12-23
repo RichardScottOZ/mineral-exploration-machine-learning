@@ -187,9 +187,9 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [Korznhinskii-Net](https://github.com/BorisKriuk/KORZHINSKII-Net) -> Physics-Informed Neural Network for Sub-Surface Mineral Prospectivity Modelling
   * [paper](https://arxiv.org/abs/2606.13695)
 
-
 ## Uncertainty
 * [MPM-uncertainty](https://github.com/ziyewangcug/MPM-uncertainty-quantification) -> Mineral Potential Mapping uncertainty quantification
+
 
 # Geology
 * [autoencoders_remotesensing](https://github.com/sydney-machine-learning/autoencoders_remotesensing)
@@ -272,12 +272,12 @@ Suggestions welcome: open a discussion, issue or pull request.
 
 ## Drilling
 * [Automated Well Log Correlation](https://github.com/dudley-fitzgerald/AutomatedWellLogCorrelation)
+* [baselode](https://github.com/darkmine-oss/baselode) -> processing, managing, and visualizing geological and mining data
+* [corel](https://github.com/RichardScottOZ/corel) -> smart computer vision model that identifies facies and performs rock typing on core images
 * [drillbench]() - repository stub - not yet existing - could be yet another project with no info until some pulication somewhere
   * [paper](https://arxiv.org/abs/2610.01204) -> Autoregressive Drillhole Modelling Under Distribution Shift
 * https://arxiv.org/abs/2610.01204
 * [Heterogenous Drilling](https://geoscienceaustralia.github.io/uncover-ml/projectreport.html#uncoverml-project-report-nicta) - Nicta/Data61 project report for looking at modelling using drillholes that don't go far enough
-* [corel](https://github.com/RichardScottOZ/corel) -> smart computer vision model that identifies facies and performs rock typing on core images
-* [baselode](https://github.com/darkmine-oss/baselode) -> processing, managing, and visualizing geological and mining data
 
 ## Paleovalleys
 * [Sub3DNet1.0: a deep-learning model for regional-scale 3D subsurface structure mapping](https://gmd.copernicus.org/articles/14/3421/2021/)
