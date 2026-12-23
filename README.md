@@ -337,18 +337,18 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [CitcomS](https://github.com/geodynamics/citcoms) -> Finite element code designed to solve compressible thermochemical convection problems relevant to Earth's mantle.
 * [LaMEM](https://github.com/UniMainzGeo/LaMEM) -> simulate various thermo-mechanical geodynamical processes such as mantle-lithosphere interaction
 * [PTatin3D](https://bitbucket.org/ptatin/ptatin3d/src/master/) -> studying long time-scale processes relevant to geodynamics [original motivation :toolkit capable of studying high-resolution, three-dimensional models of lithospheric deformation]
-* [underworld](https://github.com/underworldcode/underworld2) -> Finite element modelling of geodynamics
 * [Discern detachment of the subducting slab in an ancient subduction zone using machine learning](https://zenodo.org/records/14059244)
   * [paper](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2024JH000400)
-* [ThermoPlates](https://github.com/samuelcboone/ThermoPlates) -> integrate thermochronology data with plate tectonic, mantle dynamics, and paleoclimate model outputs for interpreting long-term exhumation histories
-  * [paper](https://www.nature.com/articles/s43247-025-03005-6)
 * [HalTracks](https://github.com/samuelcboone/HALtracks) -> AI-based approach for constraining the thermal evolution of Earth's upper crust through automated digital fission-track analysis
   * [paper](https://www.sciencedirect.com/science/article/pii/S0098300425002468?via%3Dihub)
 * [Paleocoordinates Calculator](https://zenodo.org/records/19332776) -> A user-friendly online tool for paleocoordinate calculation and 3D visualization 
   * [paper](https://www.nature.com/articles/s41598-026-46309-z#ref-CR30)
 * [platerecipy](https://github.com/pjavaheri/platerecipy) -> detecting candidate plates on global geophysical datasets.
   * [paper](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2025JB032259) ->  A random walker algorithm for plate boundary detection in spherical mantle convection models and global geophysical data sets: Application to Euler vector determination
-* [pyyBasinSubs[(https://github.com/GeoLarryLai/pyBasinSubs) -> 1D and 2D backstripping and decompaction basin analysi
+* [pyyBasinSubs](https://github.com/GeoLarryLai/pyBasinSubs) -> 1D and 2D backstripping and decompaction basin analysi
+* [ThermoPlates](https://github.com/samuelcboone/ThermoPlates) -> integrate thermochronology data with plate tectonic, mantle dynamics, and paleoclimate model outputs for interpreting long-term exhumation histories
+  * [paper](https://www.nature.com/articles/s43247-025-03005-6)
+* [underworld](https://github.com/underworldcode/underworld2) -> Finite element modelling of geodynamics
   
 ## Geophysics
 ### General
