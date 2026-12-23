@@ -405,6 +405,11 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [MagImage2Geo3D](https://github.com/neu-gjt/MagImage2Geo3D)
 	* [paper](https://www.researchgate.net/publication/348697645_3D_geological_structure_inversion_from_Noddy-generated_magnetic_data_using_deep_learning_methods)
 
+### Magnetotellurics
+[EFDOPara](https://github.com/CUG-EMI/EFDOPara) -> Efficient multi-GPU distributed training strategies for neural operator networks
+- https://www.sciencedirect.com/science/article/abs/pii/S0098300426000580 -> Efficient multi-GPU distributed training strategies for neural operator networks: Application to magnetotelluric forward modeling [UNSEEN]
+
+
 ### Seismic
 * [PINNtomo](https://github.com/tianyining/PINNtomo) -> Seismic tomography using physics-informed neural networks
 	* [paper](https://arxiv.org/abs/2104.01588)
@@ -3022,7 +3027,6 @@ https://www.researchgate.net/publication/389575997_Pole_Transformation_of_Magnet
 - https://ieeexplore.ieee.org/abstract/document/10530937 -> A Magnetotelluric Data Denoising Method Based on Lightweight Ensemble Learning [UNSEEN]
 - https://arxiv.org/abs/2609.19516 -> Continental-scale probabilistic resistivity imaging of Australia using deep learning: Implications for geology, groundwater, and critical minerals [paper claims  The code and inversion results are publicly available on Zenodo at https://doi.org/10.5281/zenodo.2280171 - not found when checked ]
 - https://academic.oup.com/gji/advance-article/doi/10.1093/gji/ggae166/7674890 -> Deep basin conductor characterization using machine learning-assisted magnetotelluric Bayesian inversion in the SW Barents Sea
-- https://www.sciencedirect.com/science/article/abs/pii/S0098300426000580 -> Efficient multi-GPU distributed training strategies for neural operator networks: Application to magnetotelluric forward modeling [UNSEEN]
 - http://en.dzkx.org/article/doi/10.6038/cjg2024R0580 -> Fast inversion method of apparent resistivity based on deep learning
 - https://www.researchgate.net/publication/367504269_Flexible_and_accurate_prior_model_construction_based_on_deep_learning_for_2D_magnetotelluric_data_inversion
 - https://www.sciencedirect.com/science/article/pii/S2214579624000510 -> Intelligent Geological Interpretation of AMT Data Based on Machine Learning
