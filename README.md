@@ -240,22 +240,18 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [CMGAT](https://github.com/Y0901/A-contrastive-multimodal-graph-attention-network)
   * [paper](https://www.sciencedirect.com/science/article/abs/pii/S0013795225006040) -> Interpretable regional-scale geological mapping using a contrastive graph attention network for multimodal data fusion and recognition of controlling factors [UNSEEN]
   * [deepwiki](https://deepwiki.com/Y0901/A-contrastive-multimodal-graph-attention-network)
+* [dawson-facies-2022](https://github.com/johnlab-research/dawson-facies-2022) -> Transfer learning for geological images
+	* [paper](https://www.sciencedirect.com/science/article/pii/S0098300422002333) - > Impact of dataset size and convolutional neural network architecture on transfer learning for carbonate rock classification
+* [Deep Learning Lithology](https://github.com/RichardScottOZ/deeplearning_lithology)
 * [GeoFormer](https://github.com/Liang-Ding/geoformer) -> Predictive Lithological Mapping and Uncertainty Quantification with Deep Learning
   * [zenodo](https://zenodo.org/records/15881531)
   * [paper](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2025JH000882) -> Supervised Swin Transformer-based predictive lithological mapping and uncertainty quantification using aeromagnetic and gravity data
-
-
+* [Litho-Classification](https://github.com/luthfigeo/Litho-Classification) -> Volcanic facies Classification using Random Forest
 * [litho2strat](https://gmd.copernicus.org/articles/19/1007/2026/) -> Estimate stratigraphy from drillhole logs using Loop techniques
   * [paper]([Automated stratigraphic interpretation from drillhole lithological descriptions with uncertainty quantification: litho2strat 1.0](https://gmd.copernicus.org/articles/19/1007/2026/) -> Automated stratigraphic interpretation from drillhole lithological descriptions with uncertainty quantification: litho2strat 1.0
-
-* [Deep Learning Lithology](https://github.com/RichardScottOZ/deeplearning_lithology)
+* [Multi-view ensemble machine learning approach for 3D modeling using geological and geophysical data](https://doi.org/10.6084/m9.figshare.23647590.v1)
 * [Rock Protolith Predictor](https://github.com/RichardScottOZ/Rock_protolith_predictor)
 * [SA Geology Lithology Predictions](https://github.com/RADutchie/SA-geology-litho-predictions)
-* [Automated Well Log Correlation](https://github.com/dudley-fitzgerald/AutomatedWellLogCorrelation)
-* [dawson-facies-2022](https://github.com/johnlab-research/dawson-facies-2022) -> Transfer learning for geological images
-	* [paper](https://www.sciencedirect.com/science/article/pii/S0098300422002333) - > Impact of dataset size and convolutional neural network architecture on transfer learning for carbonate rock classification
-* [Litho-Classification](https://github.com/luthfigeo/Litho-Classification) -> Volcanic facies Classification using Random Forest
-* [Multi-view ensemble machine learning approach for 3D modeling using geological and geophysical data](https://doi.org/10.6084/m9.figshare.23647590.v1)
 * [Petromind](https://github.com/connamulder/PetroMind) -> PetroMind: A multimodal petrographic model for rock image classification and lithological description generation
   * [paper](https://www.sciencedirect.com/science/article/pii/S2590197425000965)
 	* [paper](https://www.tandfonline.com/doi/abs/10.1080/13658816.2024.2394228)
@@ -275,6 +271,7 @@ Suggestions welcome: open a discussion, issue or pull request.
     * [data v1.1]([https://rodare.hzdr.de/record/5146)
 
 ## Drilling
+* [Automated Well Log Correlation](https://github.com/dudley-fitzgerald/AutomatedWellLogCorrelation)
 * [drillbench]() - repository stub - not yet existing - could be yet another project with no info until some pulication somewhere
   * [paper](https://arxiv.org/abs/2610.01204) -> Autoregressive Drillhole Modelling Under Distribution Shift
 * https://arxiv.org/abs/2610.01204
