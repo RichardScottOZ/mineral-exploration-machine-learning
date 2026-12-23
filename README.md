@@ -386,6 +386,7 @@ Suggestions welcome: open a discussion, issue or pull request.
 ### Electromagnetics
 * [AEM-Assist](https://github.com/GeoscienceAustralia/AEM-assist)
   * [extended abstract](https://ecat.ga.gov.au/geonetwork/srv/api/records/9090de3e-1edc-47f3-a8c0-cd13c73972bc)
+* [AOTEM](https://github.com/WAL-l/AOTEM) -> An Efficient Adaptive Octree Embedding Solver for Airborne Transient Electromagnetic Response
 * [TEM-NLnet: A Deep Denoising Network for Transient Electromagnetic Signal with Noise Learning](https://github.com/wmyCDUT/TEM-NLnet_demo)
 * [OpenEM](https://github.com/WAL-l/OpenEM) -> Large-scale multi-structural 3D datasets for electromagnetic methods
   * [Geoelectrical3D](https://github.com/WAL-l/Geoelectrical3D) -> Model generation tool for OpenEM
