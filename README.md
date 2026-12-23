@@ -213,6 +213,8 @@ Suggestions welcome: open a discussion, issue or pull request.
   * [paper](https://www.researchgate.net/publication/391580813_A_real-time_geological_sections_generation_method_for_geological_3D_models_based_on_per-pixel_linked_lists)
 * [Geoscience Transformers for Predictive Mapping of Critical Minerals](https://github.com/RichardScottOZ/geoscience-transformers-for-predictive-mapping-of-critical-minerals) 
   * [paper](https://link.springer.com/article/10.1007/s11053-025-10564-0) -> Large Language Models and Geoscience Transformers for Predictive Mapping of Canadian Critical Minerals
+* [LFD](https://github.com/ProgrammerZXG/LFD) -> Latent-Compression-Free Generative Diffusion with Geological Priors and Geophysical Regularization for Implicit Structural Modeling
+  * [paper](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-1087/egusphere-2026-1087.pdf)
 * [mapeamento_litologico_preditivo](https://github.com/Gabriel-Goes/mapeamento_litologico_preditivo)
 * [Mapping Global Lithospheric Mantle Pressure-Temperature Conditions by Machine-Learning Thermobarometry](https://zenodo.org/records/8353966)
 	* [paper](https://www.researchgate.net/publication/379639953_Mapping_Global_Lithospheric_Mantle_Pressure-Temperature_Conditions_by_Machine-Learning_Thermobarometry)
