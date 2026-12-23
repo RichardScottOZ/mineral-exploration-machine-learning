@@ -253,11 +253,13 @@ Suggestions welcome: open a discussion, issue or pull request.
 
 ## Mineralogy
 * [hywiz][(https://github.com/samthiele/hywiz/tree/v0.15)] - Predicting Mineralogy with Hyperspectral Data: A Benchmark Dataset and Machine Learning Framework to Enable Hyperspectral Geometallurgy 
+* [hklearn](https://github.com/samthiele/hklearn) -> Machine learning layer for multi-sensor hyperspectral geology
   * [zenodo](https://rodare.hzdr.de/record/4582)
   * [hywiz-zenodo](https://zenodo.org/records/20714783)
   * [hklearn-zendo](https://zenodo.org/records/20714783)
   * [paper](https://www.mdpi.com/2075-163X/16/7/674)
     * [data](https://rodare.hzdr.de/record/4582)
+    * [data v1.1]([https://rodare.hzdr.de/record/5146)
 
 ## Drilling
 * [drillbench]() - repository stub - not yet existing - could be yet another project with no info until some pulication somewhere
