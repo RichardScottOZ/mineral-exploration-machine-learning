@@ -275,6 +275,8 @@ Suggestions welcome: open a discussion, issue or pull request.
 ## Drilling
 * [Automated Well Log Correlation](https://github.com/dudley-fitzgerald/AutomatedWellLogCorrelation)
 * [baselode](https://github.com/darkmine-oss/baselode) -> processing, managing, and visualizing geological and mining data
+* [core photographs](https://github.com/MehdiSerdoun/Core-photographs) -> Weakly supervised SOM + CNN / Mean Teacher workflow for automated drill-core photograph classification
+  [paper](https://www.sciencedirect.com/science/article/pii/S0098300426000531) -> Automated classification of drill core photographs: a complete workflow for weakly supervised training
 * [corel](https://github.com/RichardScottOZ/corel) -> smart computer vision model that identifies facies and performs rock typing on core images
 * [drillbench]() - repository stub - not yet existing - could be yet another project with no info until some pulication somewhere
   * [paper](https://arxiv.org/abs/2610.01204) -> Autoregressive Drillhole Modelling Under Distribution Shift
