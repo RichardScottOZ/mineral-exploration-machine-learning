@@ -1745,6 +1745,7 @@ geometries
 * [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
 * [PDF Miner](https://github.com/euske/pdfminer)
 * [pysrread](https://github.com/RichardScottOZ/pysrread) -> Surpac data format conversions
+* [pyvnread](https://github.com/RichardScottOZ/pyvnread) -> Vulcan data format conversions
 * [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
 
 ### Datamine
