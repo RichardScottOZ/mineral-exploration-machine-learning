@@ -240,6 +240,11 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [CMGAT](https://github.com/Y0901/A-contrastive-multimodal-graph-attention-network)
   * [paper](https://www.sciencedirect.com/science/article/abs/pii/S0013795225006040) -> Interpretable regional-scale geological mapping using a contrastive graph attention network for multimodal data fusion and recognition of controlling factors [UNSEEN]
   * [deepwiki](https://deepwiki.com/Y0901/A-contrastive-multimodal-graph-attention-network)
+* [GeoFormer](https://github.com/Liang-Ding/geoformer) -> Predictive Lithological Mapping and Uncertainty Quantification with Deep Learning
+  * [zenodo](https://zenodo.org/records/15881531)
+  * [paper](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2025JH000882) -> Supervised Swin Transformer-based predictive lithological mapping and uncertainty quantification using aeromagnetic and gravity data
+
+
 * [litho2strat](https://gmd.copernicus.org/articles/19/1007/2026/) -> Estimate stratigraphy from drillhole logs using Loop techniques
   * [paper]([Automated stratigraphic interpretation from drillhole lithological descriptions with uncertainty quantification: litho2strat 1.0](https://gmd.copernicus.org/articles/19/1007/2026/) -> Automated stratigraphic interpretation from drillhole lithological descriptions with uncertainty quantification: litho2strat 1.0
 
