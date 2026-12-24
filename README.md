@@ -1850,6 +1850,7 @@ geometries
 * [pyGPlates](https://www.gplates.org/docs/pygplates/index.html)
  * [Tutorial data](https://www.earthbyte.org/webdav/ftp/earthbyte/GPlates/TutorialData_GPlates2.2.zip)
 	* [paper](https://rmets.onlinelibrary.wiley.com/doi/10.1002/gdj3.185)
+  * [thesis](https://ses.library.usyd.edu.au/handle/2123/35364)
   * [GplatesReconstructionModel](https://github.com/siwill22/GPlatesReconstructionModel)
 ### Stratigraphy
 * [SA Stratigraphy](https://github.com/RADutchie/SA-Strarigraphy-db) -> Stratigraphy database editor webapp
