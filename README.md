@@ -2068,6 +2068,7 @@ geometries
 * [Textbook](https://github.com/rougier/scientific-visualization-book)
 * [Machine Learning in the Oil and Gas industry](https://github.com/Apress/machine-learning-oil-gas-industry)
 * [Geocomputation with R](https://github.com/Robinlovelace/geocompr)
+* [Geoscientific machine learning](https://geo-sciml.com/geo-sciml.pdf) - How to guide in Julia
 * [Earthdata Cloud Cookbook](https://github.com/NASA-Openscapes/earthdata-cloud-cookbook) -> How to access NASA resources
 * [Data Cleaner's Cookbook](https://www.datafix.com.au/cookbook/about.html) -> Putting unix tools to good use for data wrangling and cleaning
 * [Encyclopedia of Mathematical Geosciences](https://link.springer.com/referencework/10.1007/978-3-030-26050-7?page=1#toc)
