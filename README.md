@@ -611,7 +611,8 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
   * [paper](https://www.sciencedirect.com/science/article/pii/S0169136825001982)
 * [GeoPaperLLM](https://huggingface.co/MiaoYu/GeoPaperLLM) -> Fine-tuned LLM for hierarchical classification of geoscience literature
   * [paper](https://dl.acm.org/doi/abs/10.1007/978-981-92-3432-5_31) -> A Fine-Tuning Based Two-Stage Framework for Hierarchical Classification of Geoscience Literature
-
+* [GR1](https://huggingface.co/xiewudi/GR1-llama+) -> Reinforcement-Enhanced LLM for Geoscience Reasoning
+  [paper](https://aclanthology.org/2026.findings-acl.1140.pdf)
 * [JiuZhou](https://github.com/THU-ESIS/JiuZhou) -> Open Foundation Language Models for Geoscience
   * [paper](https://www.tandfonline.com/doi/pdf/10.1080/17538947.2025.2449708)
 * [LAGDAL](https://github.com/JustinGOSSES/LAGDAL) -> LLM Matching geology map information to location experiments
