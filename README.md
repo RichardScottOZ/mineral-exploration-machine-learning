@@ -2064,15 +2064,16 @@ geometries
 ## Python
 * [Python geospatial analysis cookbook](https://github.com/mdiener21/python-geospatial-analysis-cookbook)
 * [Geoprocessing with Python](https://livebook.manning.com/book/geoprocessing-with-python/about-this-book/31) -> Manning livebook
-## Other
-* [Textbook](https://github.com/rougier/scientific-visualization-book)
-* [Machine Learning in the Oil and Gas industry](https://github.com/Apress/machine-learning-oil-gas-industry)
+## Geoscience
+* [Earthdata Cloud Cookbook](https://github.com/NASA-Openscapes/earthdata-cloud-cookbook) -> How to access NASA resources
+* [Encyclopedia of Mathematical Geosciences](https://link.springer.com/referencework/10.1007/978-3-030-26050-7?page=1#toc)
 * [Geocomputation with R](https://github.com/Robinlovelace/geocompr)
 * [Geoscientific machine learning](https://geo-sciml.com/geo-sciml.pdf) - How to guide in Julia
-* [Earthdata Cloud Cookbook](https://github.com/NASA-Openscapes/earthdata-cloud-cookbook) -> How to access NASA resources
-* [Data Cleaner's Cookbook](https://www.datafix.com.au/cookbook/about.html) -> Putting unix tools to good use for data wrangling and cleaning
-* [Encyclopedia of Mathematical Geosciences](https://link.springer.com/referencework/10.1007/978-3-030-26050-7?page=1#toc)
 * [Handbook of Mathematical Geosciences](https://link.springer.com/book/10.1007/978-3-319-78999-6?page=2#toc)
+* [Machine Learning in the Oil and Gas industry](https://github.com/Apress/machine-learning-oil-gas-industry)
+## Other
+* [Textbook](https://github.com/rougier/scientific-visualization-book)
+* [Data Cleaner's Cookbook](https://www.datafix.com.au/cookbook/about.html) -> Putting unix tools to good use for data wrangling and cleaning
 
 # Other
 * [GXPy](https://github.com/GeosoftInc/gxpy) -> Geosoft Python API
