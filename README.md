@@ -600,6 +600,7 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
 * [pyenchant](https://github.com/pyenchant/pyenchant) -> spelling checker
 
 ## Large Language Models
+* [GeoAssist](https://github.com/PCleverleyGeol/GeoAssist---An-open-source-autonomous-research-agent-for-geoscience-data-and-literature) ->  
 * [GeoChat](https://github.com/mbzuai-oryx/geochat) -> grounded Large Vision Language Model for Remote Sensing
 * [GeoGalactica](https://github.com/geobrain-ai/geogalactica) -> A Larger foundation language model in Geoscience
 	* [technical report](https://arxiv.org/abs/2401.00434)
@@ -608,6 +609,9 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
   * [paper](https://onlinelibrary.wiley.com/doi/abs/10.1111/tgis.70226)
 * [GeoMinLM](https://github.com/wangcug/GeoMinLM) -> GeoMinLM: A Large Language Model in Geology and Mineral Survey in Yunnan Province
   * [paper](https://www.sciencedirect.com/science/article/pii/S0169136825001982)
+* [GeoPaperLLM](https://huggingface.co/MiaoYu/GeoPaperLLM) -> Fine-tuned LLM for hierarchical classification of geoscience literature
+  * [paper](https://dl.acm.org/doi/abs/10.1007/978-981-92-3432-5_31) -> A Fine-Tuning Based Two-Stage Framework for Hierarchical Classification of Geoscience Literature
+
 * [JiuZhou](https://github.com/THU-ESIS/JiuZhou) -> Open Foundation Language Models for Geoscience
   * [paper](https://www.tandfonline.com/doi/pdf/10.1080/17538947.2025.2449708)
 * [LAGDAL](https://github.com/JustinGOSSES/LAGDAL) -> LLM Matching geology map information to location experiments
@@ -616,7 +620,6 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
 * [MetalGPT](https://huggingface.co/nn-tech/MetalGPT-1) ->  built on Qwen/Qwen3-32B and incorporates both continual pre-training and supervised fine-tuning on domain-specific data from mining and metallurgy (Norilsk)
   * [4-bit Quant](https://huggingface.co/nn-tech/MetalGPT-1-AWQ)
 * [OmniGeo](https://arxiv.org/abs/2503.16326) -> Towards a Multimodal Large Language Models for Geospatial Artificial Intelligence
-* [GeoAssist](https://github.com/PCleverleyGeol/GeoAssist---An-open-source-autonomous-research-agent-for-geoscience-data-and-literature) ->  
 
 ### Chatbots
 * [GeoGPT](https://geogpt.deep-time.org/universal-login) -> Deep Time Digital Earth Research Group from China project
