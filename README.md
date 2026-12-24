@@ -1829,29 +1829,30 @@ geometries
 ## Geochronology
 * [Geologic Time Scale](https://github.com/RichardScottOZ/GeologicTimeScale) -> Code to produce, but also has a nice regular csv of the Ages
 ## Geology
+* [Analise_de_Dados_Estruturais_Altamira](https://github.com/fnaghetini/Analise_de_Dados_Estruturais_Altamira/blob/main/Analise_de_Dados_Estruturais_Altamira.ipynb)
 * [Gempy](https://github.com/RichardScottOZ/gempy) -> Implicit Modelling
-  [geo-lm](https://github.com/williamjsdavis/geo-lm) -> GemPy models via Llama-4
+  * [geo-lm](https://github.com/williamjsdavis/geo-lm) -> GemPy models via Llama-4
 * [Gemgis](https://github.com/cgre-aachen/gemgis) -> Geospatial Data Analysis assistance 
-* [LoopStructural](https://github.com/Loop3D/LoopStructural) -> Implicity Modelling
+* [Global Tectonics](https://github.com/dhasterok/global_tectonics) -> Open source dataset to build on, plates, margins etc.
+	* [paper](https://www.sciencedirect.com/science/article/abs/pii/S0012825222001532?fr=RR-2&ref=pdf_download&rr=82b54d6f3bca5721)
+  * [zenodo additions](https://zenodo.org/record/6586972)
+* [LoopStructural](https://github.com/Loop3D/LoopStructural) -> Implicit Modelling
 * [Manual python geologia](https://github.com/kevinalexandr19/manual-python-geologia) -> Analysis of geology data
 * [Map2Loop](https://github.com/Loop3D/map2loop-2) -> 3D Modelling Automation
   * [Loop3D](https://github.com/Loop3D/Loop3D) -> GUI for Map2Loop
   * [Loop Autobedding](https://github.com/RichardScottOZ/Loop-Autobedding) -> Can you do approximates for use with above when none
-* [Pybedforms](https://github.com/AndrewAnnex/pybedforms)
-* [SA Stratigraphy](https://github.com/RADutchie/SA-Strarigraphy-db) -> Stratigraphy database editor webapp
-* [Striplog](https://github.com/agile-geoscience/striplog)
-
-* [Analise_de_Dados_Estruturais_Altamira](https://github.com/fnaghetini/Analise_de_Dados_Estruturais_Altamira/blob/main/Analise_de_Dados_Estruturais_Altamira.ipynb)
-* [Global Tectonics](https://github.com/dhasterok/global_tectonics) -> Open source dataset to build on, plates, margins etc.
-	* [paper](https://www.sciencedirect.com/science/article/abs/pii/S0012825222001532?fr=RR-2&ref=pdf_download&rr=82b54d6f3bca5721)
- * [zenodo additions](https://zenodo.org/record/6586972)
 * [Litholog](https://github.com/rgmyr/litholog)
+* [Pybedforms](https://github.com/AndrewAnnex/pybedforms)
 * [pyGPlates](https://www.gplates.org/docs/pygplates/index.html)
  * [Tutorial data](https://www.earthbyte.org/webdav/ftp/earthbyte/GPlates/TutorialData_GPlates2.2.zip)
 	* [paper](https://rmets.onlinelibrary.wiley.com/doi/10.1002/gdj3.185)
   * [GplatesReconstructionModel](https://github.com/siwill22/GPlatesReconstructionModel)
 * [Truth Tables for Consistency Checking Geological Models](https://zenodo.org/records/13948382)
   * [paper](https://gmd.copernicus.org/articles/18/71/2025/)
+### Stratigraphy
+* [SA Stratigraphy](https://github.com/RADutchie/SA-Strarigraphy-db) -> Stratigraphy database editor webapp
+* [stratapy](https://github.com/Jack6228/stratapy) -> Stratigraphic log creation
+* [Striplog](https://github.com/agile-geoscience/striplog)
  
 ## Geophysics
 * [Geoscience Australia Utilities](https://github.com/RichardScottOZ/geophys_utils)
