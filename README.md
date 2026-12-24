@@ -1785,6 +1785,7 @@ geometries
 * [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
 * [PDF Miner](https://github.com/euske/pdfminer)
 * [pysrread](https://github.com/RichardScottOZ/pysrread) -> Surpac data format conversions
+* [pytsg](https://github.com/Geological-Survey-of-Western-Australia/pytsg) -> lightweight utility that provides a simple way to load and access TSG file packages f
 * [pyvnread](https://github.com/RichardScottOZ/pyvnread) -> Vulcan data format conversions
 * [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
 
