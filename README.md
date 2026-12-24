@@ -1819,6 +1819,9 @@ geometries
 * [pytsg](https://github.com/Geological-Survey-of-Western-Australia/pytsg) -> Lightweight utility that provides a simple way to load and access TSG file packages 
 * [tsg-xr](https://github.com/CSIRO-GeoscienceAnalytics/tsg-xr) -> Load TSG packages into xarray
 
+### WellCad
+* [wellcadformats](https://github.com/dew-waterscience/wellcadformats) -> WellCAD ASCII export format reader
+
 
 ## Geochemistry
 * [Pygeochemtools](https://github.com/RADutchie/pygeochemtools) -> library and command line to enable rapid QC and plotting of geochemical data
