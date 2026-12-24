@@ -343,9 +343,7 @@ Suggestions welcome: open a discussion, issue or pull request.
   * [paper](https://www.sciencedirect.com/science/article/pii/S0098300425002468?via%3Dihub)
 * [Paleocoordinates Calculator](https://zenodo.org/records/19332776) -> A user-friendly online tool for paleocoordinate calculation and 3D visualization 
   * [paper](https://www.nature.com/articles/s41598-026-46309-z#ref-CR30)
-* [platerecipy](https://github.com/pjavaheri/platerecipy) -> detecting candidate plates on global geophysical datasets.
-  * [paper](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2025JB032259) ->  A random walker algorithm for plate boundary detection in spherical mantle convection models and global geophysical data sets: Application to Euler vector determination
-* [pyyBasinSubs](https://github.com/GeoLarryLai/pyBasinSubs) -> 1D and 2D backstripping and decompaction basin analysi
+* [pyyBasinSubs](https://github.com/GeoLarryLai/pyBasinSubs) -> 1D and 2D backstripping and decompaction basin analysis
 * [ThermoPlates](https://github.com/samuelcboone/ThermoPlates) -> integrate thermochronology data with plate tectonic, mantle dynamics, and paleoclimate model outputs for interpreting long-term exhumation histories
   * [paper](https://www.nature.com/articles/s43247-025-03005-6)
 * [underworld](https://github.com/underworldcode/underworld2) -> Finite element modelling of geodynamics
@@ -392,21 +390,6 @@ Suggestions welcome: open a discussion, issue or pull request.
   * [Geoelectrical3D](https://github.com/WAL-l/Geoelectrical3D) -> Model generation tool for OpenEM
   * [OpenEM Dataset](https://zenodo.org/records/17141981)
 
-### Inversion
-* [Machine Learning and Geophysical Inversion](https://github.com/ezygeo-ai/machine-learning-and-geophysical-inversion) -> reconstruct paper from Y. Kim and N. Nakata (The Leading Edge, Volume 37, Issue 12, Dec 2018)
-* [Deep Learning for Magnetotelluric Data Inversion](https://github.com/aeh1707/1DMD_inversion)
-  * [paper](https://www.researchgate.net/profile/Hakim-Saibi-2/publication/392579623_Comparison_of_Deep_Learning_Models_for_1D_Magnetotelluric_Inversion/links/6849494ac33afe388acb5380/Comparison-of-Deep-Learning-Models-for-1D-Magnetotelluric-Inversion.pdf)
-* [GP-Cubed](https://github.com/williamjsdavis/GP-cubed/tree/main/neural-operator-geophysics) -> Gaussian Processes for GeoPhysics and Geology Playground
-  * [article](https://posgeo.wordpress.com/2026/02/13/using-neuraloperator-for-geophysical-surrogate-modeling/) -> Using NeuralOperator for Geophysical Surrogate Modeling
-* [pyregtools](https://github.com/eric-brandao/pyregtools) -> Python tools for solving, regularizing and investigating discrete inverse problems.
-
-#### Euler deconvolution
-- https://legacy.fatiando.org/gallery/gravmag/euler_moving_window.html
-	- Harmonica version eventually? https://hackmd.io/@fatiando/development-calls-2024?utm_source=preview-mode&utm_medium=rec
-- https://notebook.community/joferkington/tutorials/1404_Euler_deconvolution/euler-deconvolution-examples
-- https://github.com/ffigura/Euler-deconvolution-plateau
-
-
 ### Gravity
 * [Recovering 3D Basement Relief Using Gravity Data Through Convolutional Neural Networks]
 	* [Data](10.5281/zenodo.5543969)
@@ -441,22 +424,37 @@ Suggestions welcome: open a discussion, issue or pull request.
 ### Seismology
 * [obspy](https://github.com/obspy/obspy) -> framework for processing seismological
 
+#### Euler deconvolution
+- https://legacy.fatiando.org/gallery/gravmag/euler_moving_window.html
+	- Harmonica version eventually? https://hackmd.io/@fatiando/development-calls-2024?utm_source=preview-mode&utm_medium=rec
+- https://notebook.community/joferkington/tutorials/1404_Euler_deconvolution/euler-deconvolution-examples
+- https://github.com/ffigura/Euler-deconvolution-plateau
+
+### Inversion
+* [Machine Learning and Geophysical Inversion](https://github.com/ezygeo-ai/machine-learning-and-geophysical-inversion) -> reconstruct paper from Y. Kim and N. Nakata (The Leading Edge, Volume 37, Issue 12, Dec 2018)
+* [Deep Learning for Magnetotelluric Data Inversion](https://github.com/aeh1707/1DMD_inversion)
+  * [paper](https://www.researchgate.net/profile/Hakim-Saibi-2/publication/392579623_Comparison_of_Deep_Learning_Models_for_1D_Magnetotelluric_Inversion/links/6849494ac33afe388acb5380/Comparison-of-Deep-Learning-Models-for-1D-Magnetotelluric-Inversion.pdf)
+* [GP-Cubed](https://github.com/williamjsdavis/GP-cubed/tree/main/neural-operator-geophysics) -> Gaussian Processes for GeoPhysics and Geology Playground
+  * [article](https://posgeo.wordpress.com/2026/02/13/using-neuraloperator-for-geophysical-surrogate-modeling/) -> Using NeuralOperator for Geophysical Surrogate Modeling
+* [pyregtools](https://github.com/eric-brandao/pyregtools) -> Python tools for solving, regularizing and investigating discrete inverse problems.
+
 ### Petrophysics
 * [ML4Rocks](https://github.com/clberube/ml4rocks) -> Some intro work
-
 
 ### Tectonics
 * [Discern detachment of the subducting slab in an ancient subduction zone using machine learning](https://github.com/dzheng2333/basalt_geochemistry) -> Notebook
 	* [figshare](https://figshare.com/articles/dataset/Supporting_information_for_A_machine_learning_approach_to_identify_the_abrupt_transition_of_tectonic_settings_using_trace_elemental_dataset_of_basalts_/24015024)
-* [Colab notebook](https://data.csiro.au/collection/csiro:61119) -> Google Colab input file for benchmark results of ML-SEISMIC publication
+* [ML-SEISMIC Colab notebook](https://data.csiro.au/collection/csiro:61119) -> Google Colab input file for benchmark results of ML-SEISMIC publication
 	* [paper](https://www.researchgate.net/publication/376892064_Physics-informed_neural_network_reconciles_Australian_displacements_and_tectonic_stresses)
+* [Physics-Infomred Neural Networks for fault slip simulation with rate and state friction law](https://github.com/RichardScottOZ/PINN_3DSSE/tree/main)
+	* [simulation and frictional paramter estimation on slow slip events](https://zenodo.org/records/13731480)
+	* [paper](https://d197for5662m48.cloudfront.net/documents/publicationstatus/223843/preprint_pdf/29c1d7b3b99de49d81f41725303268db.pdf) -> Physics-Informed Deep Learning for Estimating the Spatial Distribution of Frictional Parameters in Slow Slip Regions
+* [platerecipy](https://github.com/pjavaheri/platerecipy) -> detecting candidate plates on global geophysical datasets.
+  * [paper](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2025JB032259) ->  A random walker algorithm for plate boundary detection in spherical mantle convection models and global geophysical data sets: Application to Euler vector determination
 * [Unleashing the power of Machine
 Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_project])
 	* [Honours Thesis](https://www.researchgate.net/profile/Xuzeng-He/publication/380316113_Unleashing_the_power_of_Machine_Learning_in_Geodynamics/links/6634eac535243041535c878b/Unleashing-the-power-of-Machine-Learning-in-Geodynamics.pdf)
   [related](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_project/blob/main/misc_pdfs/Atkins_Thesis_Finding_the_patterns_in_mantle_convection.pdf)
-* [Physics-Infomred Neural Networks for fault slip simulation with rate and state friction law](https://github.com/RichardScottOZ/PINN_3DSSE/tree/main)
-	* [simulation and frictional paramter estimation on slow slip events](https://zenodo.org/records/13731480)
-	* [paper](https://d197for5662m48.cloudfront.net/documents/publicationstatus/223843/preprint_pdf/29c1d7b3b99de49d81f41725303268db.pdf) -> Physics-Informed Deep Learning for Estimating the Spatial Distribution of Frictional Parameters in Slow Slip Regions
 	
   
 # Geochemistry
