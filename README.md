@@ -496,6 +496,8 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
 * [Recognizing-geochemical-spatial-patterns-using-DCN-guided-with-geological-knowledge](https://github.com/Aleksiyu/)
   * [paper](https://gmd.copernicus.org/articles/19/2219/2026/)
   * [Zenodo](https://zenodo.org/records/18454129)
+* [ReX-CoDA](https://github.com/ogonna-emenaha/ReX-CoDA) -> Regression-based Flexible-Limit Compositional Data Imputation
+  * [paper](https://link.springer.com/article/10.1007/s11004-026-10331-8)
 * [Secular Changes in the Occurrence of Subduction During the Archean](https://zenodo.org/records/10418615) -> Zenodo code archive
 	* [paper] https://www.researchgate.net/publication/380289934_Secular_Changes_in_the_Occurrence_of_Subduction_During_the_ArcheanA machine learning approach to discrimination of igneous rocks and ore deposits by zircon trace elements 
  
