@@ -1769,7 +1769,6 @@ geometries
 #### Other
 * [Smoothify](https://github.com/DPIRD-DMA/Smoothify) -> Smoothing out polygonised raster data
 
-
 ## Data Collection
 * [PiAutoStage](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2021GC009693) -> 'An Open-Source 3D Printed Tool for the Automatic Collection of High-Resolution Microscope Imagery;' designed for mineral samples.
 
@@ -1787,42 +1786,33 @@ geometries
 * [pysrread](https://github.com/RichardScottOZ/pysrread) -> Surpac data format conversions
 * [pyvnread](https://github.com/RichardScottOZ/pyvnread) -> Vulcan data format conversions
 * [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
-
-
 ### Datamine
 * [mining-ds-toolkit](https://github.com/matthew-nimmo/mining-ds-toolkit) -> Datamine binary converter
   * [python conversion fork](https://github.com/RichardScottOZ/mining-ds-toolkit)
-
 ### Geosoft
 * [Geosoft Grid to Raster](https://github.com/RichardScottOZ/Geosoft-Grid-to-Raster)
 * [Harmonica Geosoft Grid](https://github.com/fatiando/harmonica/pull/348) -> Pull request in progress on conversion to xarray
   * [Loop Geosoft Grid](https://github.com/Loop3D/geosoft_grid) -> old version
 * [PYGDB](https://github.com/jcapriot/pygdb) -> Geosoft gdb and grd conversion in python and rust
-
 ### GOCAD
 * [AuScope](https://github.com/RichardScottOZ/geomodel-2-3dweb) -> Data from binary GOCAD models
 * [GOCAD SG Grid Reader](https://github.com/RichardScottOZ/GOCAD_SG_Grid_Reader)
 	* [geomodel-2-3dweb](https://github.com/RichardScottOZ/geomodel-2-3dweb) -> In here they have a method to extract data from binary GOCAD SG Grids
 * [GOCAD TS Surface Reader](https://github.com/RichardScottOZ/GOCAD_TS-Surface-Reader) -> GOCAD TS Surface Reader
 * [pygocad](https://github.com/RichardScottOZ/pygocad) -> GOCAD data format reader and converter
-
 ### Leapfrog
 * [Leapfrog Mesh Reader](https://github.com/ThomasMGeo/leapfrogmshreader) -> Read Leapfrog .msh files
-* [pylfreader](https://github.com/RichardScottOZ/pylfread) -> Read and convert various generations of leapfrog binary formats natively
-
-
+* [pylfread](https://github.com/RichardScottOZ/pylfread) -> Read and convert various generations of leapfrog binary formats natively
 ### Analytical Spectral Devices
 * [SpecDal](https://github.com/EnSpec/SpecDAL) -> Readers for ASD, SVC, and PSR spectrometers
 * [pyASDReader](https://github.com/KaiTastic/pyASDReader) -> Read and parse all versions (v1-v8) of ASD (Analytical Spectral Devices) binary spectral files
-
 ### The Spectral Geologist
 * [pytsg](https://github.com/Geological-Survey-of-Western-Australia/pytsg) -> Lightweight utility that provides a simple way to load and access TSG file packages 
 * [tsg-xr](https://github.com/CSIRO-GeoscienceAnalytics/tsg-xr) -> Load TSG packages into xarray
-
 ### WellCad
 * [wellcadformats](https://github.com/dew-waterscience/wellcadformats) -> WellCAD ASCII export format reader
+* [pywclread](https://github.com/alt-lu/pywellcad) -> WellCAD binary format reader
 * [pywellcad](https://github.com/alt-lu/pywellcad) -> Reader that requires WellCAD installation
-
 
 ## Geochemistry
 * [Geochemical levelling](https://github.com/GeoscienceAustralia/geochemical-levelling)
