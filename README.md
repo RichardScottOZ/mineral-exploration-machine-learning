@@ -1783,11 +1783,11 @@ geometries
 * [Geophysics Data Reverse Engineering](https://github.com/RichardScottOZ/geophysics-data-reverse-engineering) -> framework for analysing and reverse engineering legacy binary geophysics data formats
 * [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
 * [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
-* [pyASDReader](https://github.com/KaiTastic/pyASDReader) -> Read and parse all versions (v1-v8) of ASD (Analytical Spectral Devices) binary spectral files
 * [PDF Miner](https://github.com/euske/pdfminer)
 * [pysrread](https://github.com/RichardScottOZ/pysrread) -> Surpac data format conversions
 * [pyvnread](https://github.com/RichardScottOZ/pyvnread) -> Vulcan data format conversions
 * [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
+
 
 ### Datamine
 * [mining-ds-toolkit](https://github.com/matthew-nimmo/mining-ds-toolkit) -> Datamine binary converter
@@ -1810,6 +1810,10 @@ geometries
 * [Leapfrog Mesh Reader](https://github.com/ThomasMGeo/leapfrogmshreader) -> Read Leapfrog .msh files
 * [pylfreader](https://github.com/RichardScottOZ/pylfread) -> Read and convert various generations of leapfrog binary formats natively
 
+
+### Analytical Spectral Devices
+* [SpecDal](https://github.com/EnSpec/SpecDAL) -> Readers for ASD, SVC, and PSR spectrometers
+* [pyASDReader](https://github.com/KaiTastic/pyASDReader) -> Read and parse all versions (v1-v8) of ASD (Analytical Spectral Devices) binary spectral files
 
 ### The Spectral Geologist
 * [pytsg](https://github.com/Geological-Survey-of-Western-Australia/pytsg) -> Lightweight utility that provides a simple way to load and access TSG file packages 
