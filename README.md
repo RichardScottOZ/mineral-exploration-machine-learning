@@ -1825,11 +1825,11 @@ geometries
 
 
 ## Geochemistry
+* [Geochemical levelling](https://github.com/GeoscienceAustralia/geochemical-levelling)
+* [Periodic Table](https://github.com/pkienzle/periodictable)
 * [Pygeochemtools](https://github.com/RADutchie/pygeochemtools) -> library and command line to enable rapid QC and plotting of geochemical data
 * [SA Geochemical Maps](https://github.com/GeologicalSurveySouthAustralia/SA-geochemical-maps) -> Data Analysis and plotting of South Australia geochemistry data from the Geological Survey of SA
-* [Geochemical levenning](https://github.com/GeoscienceAustralia/geochemical-levelling)
 * [Scott Halley's geochemistry tutorial](https://github.com/DinaKlim/Scott-Halley-s-geochemistry-tutorial)
-* [Periodic Table](https://github.com/pkienzle/periodictable)
 ## Geostatistics
 * [Geostatspy](https://github.com/GeostatsGuy/GeostatsPy)
 * [PyInterpolate](https://github.com/DataverseLabs/pyinterpolate)
