@@ -1785,7 +1785,6 @@ geometries
 * [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
 * [PDF Miner](https://github.com/euske/pdfminer)
 * [pysrread](https://github.com/RichardScottOZ/pysrread) -> Surpac data format conversions
-* [pytsg](https://github.com/Geological-Survey-of-Western-Australia/pytsg) -> lightweight utility that provides a simple way to load and access TSG file packages f
 * [pyvnread](https://github.com/RichardScottOZ/pyvnread) -> Vulcan data format conversions
 * [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
 
@@ -1810,6 +1809,10 @@ geometries
 * [Leapfrog Mesh Reader](https://github.com/ThomasMGeo/leapfrogmshreader) -> Read Leapfrog .msh files
 * [pylfreader](https://github.com/RichardScottOZ/pylfread) -> Read and convert various generations of leapfrog binary formats natively
 
+
+### The Spectral Geologist
+* [pytsg](https://github.com/Geological-Survey-of-Western-Australia/pytsg) -> Lightweight utility that provides a simple way to load and access TSG file packages 
+* [tsg-xr](https://github.com/CSIRO-GeoscienceAnalytics/tsg-xr) -> Load TSG packages into xarray
 
 
 ## Geochemistry
