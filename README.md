@@ -1681,6 +1681,7 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
     * [QGIS Project Packager](https://github.com/gbrlpzz/qgis_project_packager)
 	* [Weights-of-Evidence](https://github.com/chudasama-bijal/QGIS-Plugin-Weights-of-Evidence-Model)
 	 * [plugin](https://plugins.qgis.org/plugins/wofe_module/)
+  * [GeoLibre](https://github.com/opengeos/GeoLibre) -> Lightweight web based GIS
   * [GRASS](https://github.com/OSGeo/grass) 
   * [saga](https://github.com/saga-gis/saga-gis) -> mirror of sourceforge
   * [RustGIS](https://github.com/opengeos/RustGIS) -> Lightweight GIS in Rust
