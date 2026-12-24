@@ -1782,6 +1782,7 @@ geometries
 * [geoh5 bridge](https://github.com/RichardScottOZ/geoh5-bridge)
 * [Geophysics Data Reverse Engineering](https://github.com/RichardScottOZ/geophysics-data-reverse-engineering) -> framework for analysing and reverse engineering legacy binary geophysics data formats
 * [mapgis2shp](https://github.com/RichardScottOZ/mapgis2shp) -> Convert Chinese GIS format to shapefile
+  * [paper](https://assets-eu.researchsquare.com/files/rs-10447341/v1_covered_e04f93f4-9404-40f5-8fa4-5946724fbccb.pdf?c=1792801464)
 * [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
 * [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
 * [PDF Miner](https://github.com/euske/pdfminer)
