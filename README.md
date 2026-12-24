@@ -1783,6 +1783,7 @@ geometries
 * [Geophysics Data Reverse Engineering](https://github.com/RichardScottOZ/geophysics-data-reverse-engineering) -> framework for analysing and reverse engineering legacy binary geophysics data formats
 * [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
 * [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
+* [pyASDReader](https://github.com/KaiTastic/pyASDReader) -> Read and parse all versions (v1-v8) of ASD (Analytical Spectral Devices) binary spectral files
 * [PDF Miner](https://github.com/euske/pdfminer)
 * [pysrread](https://github.com/RichardScottOZ/pysrread) -> Surpac data format conversions
 * [pyvnread](https://github.com/RichardScottOZ/pyvnread) -> Vulcan data format conversions
