@@ -416,6 +416,9 @@ Suggestions welcome: open a discussion, issue or pull request.
 * [Fast imaging for the 3D density structures by machine learning approach](https://github.com/LiYongbo-geo/GV-Net-code)
 	* [paper](https://www.researchgate.net/publication/366922016_Fast_imaging_for_the_3D_density_structures_by_machine_learning_approach)
 - [Gravity Geophysics](https://github.com/JuliaGeophysics/GravityGeophysics.jl) -> Julia package for 3D gravity forward modeling and analysis with UBC-GIF format support
+
+### Induced Polarison
+* [sip-decomposition-net](https://github.com/clberube/sip-decomposition-net) -> A complex-valued variational autoencoder (CVAE) for decomposing spectral induced polarization (SIP) data into relaxation time distributions (RTD)
  
 ### Magnetics
 * [High-resolution aeromagnetic map through Adapted-SRGAN](https://github.com/MBS1984/Adapted-SRGAN)geoph
