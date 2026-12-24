@@ -2065,6 +2065,7 @@ geometries
 * [Python geospatial analysis cookbook](https://github.com/mdiener21/python-geospatial-analysis-cookbook)
 * [Geoprocessing with Python](https://livebook.manning.com/book/geoprocessing-with-python/about-this-book/31) -> Manning livebook
 ## Geoscience
+* [Application of Big Data Mining, Machine Learning and Artificial Intelligence in Geoscience, 2nd Edition](https://www.mdpi.com/books/reprint/12605-application-of-big-data-mining-machine-learning-and-artificial-intelligence-in-geoscience-2nd)
 * [Earthdata Cloud Cookbook](https://github.com/NASA-Openscapes/earthdata-cloud-cookbook) -> How to access NASA resources
 * [Encyclopedia of Mathematical Geosciences](https://link.springer.com/referencework/10.1007/978-3-030-26050-7?page=1#toc)
 * [Geocomputation with R](https://github.com/Robinlovelace/geocompr)
