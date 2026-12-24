@@ -620,6 +620,9 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
 	* [Learning Foundation Language Models for Geoscience Knowledge Understanding and Utilization paper](https://arxiv.org/pdf/2306.05064.pdf)
 * [MetalGPT](https://huggingface.co/nn-tech/MetalGPT-1) ->  built on Qwen/Qwen3-32B and incorporates both continual pre-training and supervised fine-tuning on domain-specific data from mining and metallurgy (Norilsk)
   * [4-bit Quant](https://huggingface.co/nn-tech/MetalGPT-1-AWQ)
+* [MSEarth](https://github.com/xiangyu-mm/MSEarth) -> 
+  * [dataset](https://huggingface.co/MSEarth) -> A Benchmark for Multimodal Scientific Comprehension of Earth Science
+  * [paper](https://aclanthology.org/2026.acl-long.239.pdf)
 * [OmniGeo](https://arxiv.org/abs/2503.16326) -> Towards a Multimodal Large Language Models for Geospatial Artificial Intelligence
 
 ### Chatbots
