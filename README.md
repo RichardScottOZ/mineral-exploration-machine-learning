@@ -2380,6 +2380,10 @@ geometries
 ### Ireland
 * [MPM](https://www.gsi.ie/en-ie/data-and-maps/Pages/Minerals.aspx) -> Mineral Potentinal Mapping project
 
+## Asia
+### China
+[Compilation of Geospatial Data (GIS) for the Mineral Industries and Related Infrastructure of the People's Republic of China](https://www.sciencebase.gov/catalog/item/64348094d34ee8d4add91365) -> USGS datasource
+
 # Papers with Code 
 ### NLP
 - https://www.sciencedirect.com/science/article/pii/S2590197422000064?via%3Dihub#bib20- -> Geoscience language models and their intrinsic evaluation -> NRCan code above [includes model]
