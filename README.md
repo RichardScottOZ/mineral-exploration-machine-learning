@@ -1843,12 +1843,14 @@ geometries
   * [Loop Autobedding](https://github.com/RichardScottOZ/Loop-Autobedding) -> Can you do approximates for use with above when none
 * [Litholog](https://github.com/rgmyr/litholog)
 * [Pybedforms](https://github.com/AndrewAnnex/pybedforms)
+* [Truth Tables for Consistency Checking Geological Models](https://zenodo.org/records/13948382)
+  * [paper](https://gmd.copernicus.org/articles/18/71/2025/)
+### Spatiotemporal
+* [pydtdm](https://github.com/singhsatyampratap/pyDTDM) -> eep time data mining, offering efficient tools to analyze spatiotemporal raster, vector and gpml datasets
 * [pyGPlates](https://www.gplates.org/docs/pygplates/index.html)
  * [Tutorial data](https://www.earthbyte.org/webdav/ftp/earthbyte/GPlates/TutorialData_GPlates2.2.zip)
 	* [paper](https://rmets.onlinelibrary.wiley.com/doi/10.1002/gdj3.185)
   * [GplatesReconstructionModel](https://github.com/siwill22/GPlatesReconstructionModel)
-* [Truth Tables for Consistency Checking Geological Models](https://zenodo.org/records/13948382)
-  * [paper](https://gmd.copernicus.org/articles/18/71/2025/)
 ### Stratigraphy
 * [SA Stratigraphy](https://github.com/RADutchie/SA-Strarigraphy-db) -> Stratigraphy database editor webapp
 * [stratapy](https://github.com/Jack6228/stratapy) -> Stratigraphic log creation
