@@ -648,6 +648,8 @@ Learning in Geodynamics](https://github.com/GiteonCaulfied/COMP4560_stokes_ml_pr
 ### Agents
 * [GeoAgent](https://github.com/Yusin2Chen/GeoAgent) -> An LLM Agent for Automatic Geospatial Data Analysis
   * [paper](https://arxiv.org/abs/2410.18792)
+* [GeoMind](https://github.com/lqzxt/GeoMind) -> Context-Aware Lithology Prediction via Evidence-Grounded Agentic Reasoning
+  * [paper](https://arxiv.org/pdf/2604.21501)
 * [GeoNemo](https://github.com/NVIDIA/geonemo) -> GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents
 
 # Remote Sensing
