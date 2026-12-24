@@ -1821,6 +1821,7 @@ geometries
 
 ### WellCad
 * [wellcadformats](https://github.com/dew-waterscience/wellcadformats) -> WellCAD ASCII export format reader
+* [pywellcad](https://github.com/alt-lu/pywellcad) -> Reader that requires WellCAD installation
 
 
 ## Geochemistry
