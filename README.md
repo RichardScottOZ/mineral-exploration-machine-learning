@@ -1798,8 +1798,9 @@ geometries
 ## Electgromagnetics
 * [mtpy v2](https://github.com/MTgeophysics/mtpy-v2) -> Magnetotellujrics EDI, EMTFXML, J-file, Z-file, AVG-file reader
 * [pycsamt](https://github.com/earthai-tech/pycsamt) -> Toolkit for controlled-source and natural-source electromagnetic (EM) geophysics — CSAMT, AMT, MT, and TDEM
-* [pyremread(https://github.com/RichardScottOZ/pyemread) -> EM / IP / MT & Encom Session Survey Reader
+* [pyremread(https://github.com/RichardScottOZ/pyemread) -> EM / IP / MT (.tem .pem .sdm .dmp .gdd .ip .inv .cnv .ses .skb)
 * [pygimli](https://github.com/gimli-org/pyGIMLi]) -> EM .dat .inv reader
+
 
 ### Geosoft
 * [Geosoft Grid to Raster](https://github.com/RichardScottOZ/Geosoft-Grid-to-Raster)
