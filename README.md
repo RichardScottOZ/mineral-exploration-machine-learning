@@ -1797,6 +1797,7 @@ geometries
 ## Electgromagnetics
 * [pycsamt](https://github.com/earthai-tech/pycsamt) -> Toolkit for controlled-source and natural-source electromagnetic (EM) geophysics — CSAMT, AMT, MT, and TDEM
 * [pyremread(https://github.com/RichardScottOZ/pyemread) -> EM / IP / MT & Encom Session Survey Reader
+* [pygimli](https://github.com/gimli-org/pyGIMLi]) -> EM .dat .inv reader
 
 ### Geosoft
 * [Geosoft Grid to Raster](https://github.com/RichardScottOZ/Geosoft-Grid-to-Raster)
