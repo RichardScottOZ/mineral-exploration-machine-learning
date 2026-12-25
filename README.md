@@ -2382,6 +2382,9 @@ geometries
 * [A database for igneous rocks of the Newfoundland Appalachians](https://zenodo.org/records/15043586)
   * [paper](https://www.nature.com/articles/s41597-025-05090-w)
 
+### USA Geochronology
+* [USGS Geochronology](https://pubs.usgs.gov/publication/dr1227) -> Collection of USA geohronology
+
 ## Europe 
 ### European 
 * [Dataset for Critical Minerals Hard Rock Deposits](https://zenodo.org/records/15234833)
@@ -2391,6 +2394,8 @@ geometries
 * [MPM](https://www.gsi.ie/en-ie/data-and-maps/Pages/Minerals.aspx) -> Mineral Potentinal Mapping project
 
 ## Asia
+### East Asia
+[Compilation of East Asia Thermochronology](https://zenodo.org/records/17897019) -> Compilation of East Asia Thermochronology
 ### China
 [Compilation of Geospatial Data (GIS) for the Mineral Industries and Related Infrastructure of the People's Republic of China](https://www.sciencebase.gov/catalog/item/64348094d34ee8d4add91365) -> USGS datasource
 
