@@ -1122,7 +1122,7 @@ https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf
  * [github](https://github.com/IPISResearch)
 * [Uganda](https://gmis.beak.de/geoserver/uganda/wms?VERSION=1.3.0) -> GMIS WMS
 
-### General
+### Generals
 * [Mineral Exploration Web Services](https://github.com/jack-tuna/Mineral_Exploration_Web_Services) -> QGIS plugin with access to many relevant web services
 
 ## Other
@@ -2302,6 +2302,7 @@ geometries
 #### Geophysics
 * [AusLAMP 3D](https://catalog.sarig.sa.gov.au/geonetwork/srv/eng/catalog.search#/metadata/1cab41af-eddf-40e4-b091-a6e733e5701a) -> Magnetotelluric inversions
 * [GCAS](https://catalog.sarig.sa.gov.au/geonetwork/srv/eng/catalog.search#/metadata/1ce5ea8f-b6f6-42bb-9061-6a95862840d5) -> Gawler Craton Airborne Survey
+* [Curnamona Cube MT](https://ecat.ga.gov.au/geonetwork/srv/api/records/41c8e55f-d980-45c7-86bd-7800acfbae1a?language=eng)
 * [Gravity](https://catalog.sarig.sa.gov.au/geonetwork/srv/eng/catalog.search#/metadata/f1c5ab7f-21c8-4ed3-85fa-14f6dba40ca6) -> Gravity grids
  * [Stations](https://catalog.sarig.sa.gov.au/geonetwork/srv/eng/catalog.search#/metadata/c6c2c74e-3567-4dbd-8261-c08cda3969c0) -> Gravity stations
 * [Magnetics](https://catalog.sarig.sa.gov.au/geonetwork/srv/eng/catalog.search#/metadata/1a797550-8d6b-4ab1-81f2-be6ed15f06d0) -> Magnetics
@@ -2384,8 +2385,13 @@ geometries
 * [A database for igneous rocks of the Newfoundland Appalachians](https://zenodo.org/records/15043586)
   * [paper](https://www.nature.com/articles/s41597-025-05090-w)
 
-### USA Geochronology
+## USA 
+### Geochronology
 * [USGS Geochronology](https://pubs.usgs.gov/publication/dr1227) -> Collection of USA geohronology
+### Geochemistry
+* [USGS Geochemistry]https://scixplorer.org/abs/2026usgs.data.1183M/abstract
+### Alaska
+* [USGS Alaska Magnetic Susceptibility](https://scixplorer.org/abs/2026usgs.data.1183M/abstract) -> Magsus from rocks in lab
 
 ## Europe 
 ### European 
