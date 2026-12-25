@@ -1790,7 +1790,7 @@ geometries
 * [pysrfread](https://github.com/RichardScottOZ/pysrfread) -> Surfer .srf data format reader
 * [pysrread](https://github.com/RichardScottOZ/pysrread) -> Surpac data format conversions
 * [pyvnread](https://github.com/RichardScottOZ/pyvnread) -> Vulcan data format conversions
-* [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF)
+* [VTK to DXF](https://github.com/RichardScottOZ/VTK-to-DXF) -> Convert VTK to DXF
 ### Datamine
 * [mining-ds-toolkit](https://github.com/matthew-nimmo/mining-ds-toolkit) -> Datamine binary converter
   * [python conversion fork](https://github.com/RichardScottOZ/mining-ds-toolkit)
