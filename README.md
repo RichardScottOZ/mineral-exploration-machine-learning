@@ -948,6 +948,7 @@ If listed it is assumed they are generally data, if just pictures like WMS it wi
 * [Field Geology](https://services.ga.gov.au/gis/field-geology/wfs)
 * [Deep Lithosphere](http://deep-lithospheric-structure.gs.cloud.ga.gov.au/ows) -> Deep Lithospheric Mineral Potential
 * [Geochronology](http://geochronology-isotopes.gs.cloud.ga.gov.au/ows) -> Geochronology
+* [Strontium Isoscape of Australia](https://researchdata.edu.au/a-bioavailable-strontium-initial-contribution/3479472)
 * [Geological Provinces](https://services.ga.gov.au/gis/services/australian_geological_provinces/mapserver/wfsserver?version=2.0.0)
 * [WMS](https://services.ga.gov.au/gis/rest/services/Australian_Geological_Provinces/MapServer) -> WMS picture
 * [EGGS](http://services.ga.gov.au/gis/eggs/wms) -> Estimates of Geological and Geophysical Surfaces
@@ -2126,7 +2127,8 @@ geometries
 * [Curvature](https://www.3dearth.uni-kiel.de/en/public-data-products) -> Global curvature analysis from gravity gradient data
 * [WGM 2012](https://bgi.obs-mip.fr/data-products/grids-and-models/wgm2012-global-model/)
 #### Magnetics
-* [EAMG2V3](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.geophysical_models:EMAG2_V3) _> Earth Magnetic Anomaly Grid
+* [EMAG2V3](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.geophysical_models:EMAG2_V3) -> Earth Magnetic Anomaly Grid
+  * [EMAG2V3QT zenodo](https://zenodo.org/records/18217396) -> A Revised Earth Magnetic Anomaly Grid to Address the Huge Data Gap in the Qinghai-Xizang Plateau
 * [WDMAM](https://geomag.org/models/wdmam.html) -> World Digital Magnetic Anomaly Map
 #### Magnetotellurics
 * [EMC](https://ds.iris.edu/ds/products/emc-globalem-2015-02x02/) -> global 3D inverse model of electrical conductivity 
