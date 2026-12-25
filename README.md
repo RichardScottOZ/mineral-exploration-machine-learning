@@ -1784,6 +1784,7 @@ geometries
 * [mapgis2shp](https://github.com/RichardScottOZ/mapgis2shp) -> Convert Chinese GIS format to shapefile
   * [paper](https://assets-eu.researchsquare.com/files/rs-10447341/v1_covered_e04f93f4-9404-40f5-8fa4-5946724fbccb.pdf?c=1792801464)
 * [OMF](https://github.com/gmggroup/omf) -> Open Mining Format for conversion between things
+* [pyintread](https://github.com/RichardScottOZ/pyintread) -> Read Intrepid multi-file line and point vector databases (..DIR, .PD, .PD.vec, .isi, INDEX.PD
 * [pymmread](https://github.com/RichardScottOZ/pymmread) -> Micromine data format conversions
 * [PDF Miner](https://github.com/euske/pdfminer)
 * [pysrfread](https://github.com/RichardScottOZ/pysrfread) -> Surfer .srf data format reader
@@ -1795,6 +1796,7 @@ geometries
   * [python conversion fork](https://github.com/RichardScottOZ/mining-ds-toolkit)
 
 ## Electgromagnetics
+* [mtpy v2](https://github.com/MTgeophysics/mtpy-v2) -> Magnetotellujrics EDI, EMTFXML, J-file, Z-file, AVG-file reader
 * [pycsamt](https://github.com/earthai-tech/pycsamt) -> Toolkit for controlled-source and natural-source electromagnetic (EM) geophysics — CSAMT, AMT, MT, and TDEM
 * [pyremread(https://github.com/RichardScottOZ/pyemread) -> EM / IP / MT & Encom Session Survey Reader
 * [pygimli](https://github.com/gimli-org/pyGIMLi]) -> EM .dat .inv reader
