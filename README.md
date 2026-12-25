@@ -1793,6 +1793,10 @@ geometries
 ### Datamine
 * [mining-ds-toolkit](https://github.com/matthew-nimmo/mining-ds-toolkit) -> Datamine binary converter
   * [python conversion fork](https://github.com/RichardScottOZ/mining-ds-toolkit)
+
+## Electgromagnetics
+* [pycsamt](https://github.com/earthai-tech/pycsamt) -> Toolkit for controlled-source and natural-source electromagnetic (EM) geophysics — CSAMT, AMT, MT, and TDEM
+
 ### Geosoft
 * [Geosoft Grid to Raster](https://github.com/RichardScottOZ/Geosoft-Grid-to-Raster)
 * [Harmonica Geosoft Grid](https://github.com/fatiando/harmonica/pull/348) -> Pull request in progress on conversion to xarray
