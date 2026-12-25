@@ -2373,6 +2373,7 @@ geometries
 ## Canada
 ### Geochemistry
 * [Database of Canadian surveys](https://geochem.nrcan.gc.ca/cdogs/content/main/home_en.htm) -> some standardisation done here
+* [Geochemistry and X-ray diffraction data from rock salts and saltwork wastes of Canada](https://data.mendeley.com/datasets/y4gcf884x8/6)
 ### Geology
 * [Map](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/downloade.web&search1=R=208175)
 * [Geology](https://ostrnrcan-dostrncan.canada.ca/entities/publication/8ac30d9e-5be6-44b6-8119-848ab893f1e7) -> Updated Bedrock geology map
