@@ -949,7 +949,7 @@ If listed it is assumed they are generally data, if just pictures like WMS it wi
 * [Deep Lithosphere](http://deep-lithospheric-structure.gs.cloud.ga.gov.au/ows) -> Deep Lithospheric Mineral Potential
 * [Geochronology](http://geochronology-isotopes.gs.cloud.ga.gov.au/ows) -> Geochronology
 * [Strontium Isoscape of Australia](https://researchdata.edu.au/a-bioavailable-strontium-initial-contribution/3479472)
-* [Geological Provinces](https://services.ga.gov.au/gis/services/australian_geological_provinces/mapserver/wfsserver?version=2.0.0)
+* [Geological Provinces](https://services.ga.gov.au/gis/services/australian_geological_provinces/mapserver/wfsserver?version=2.0.0) -> Strontium isotope coverage
 * [WMS](https://services.ga.gov.au/gis/rest/services/Australian_Geological_Provinces/MapServer) -> WMS picture
 * [EGGS](http://services.ga.gov.au/gis/eggs/wms) -> Estimates of Geological and Geophysical Surfaces
 * [Chronostratigraphic Surfaces](https://services.ga.gov.au/gis/eggs/aus_chronostrat_v1/wms) -> 3D Chronostratigraphic Model of Australia 
