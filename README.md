@@ -2389,7 +2389,7 @@ geometries
 ### Geochronology
 * [USGS Geochronology](https://pubs.usgs.gov/publication/dr1227) -> Collection of USA geohronology
 ### Geochemistry
-* [USGS Geochemistry]https://scixplorer.org/abs/2026usgs.data.1183M/abstract
+* [USGS Geochemistry](https://scixplorer.org/abs/2026usgs.data....9G/abstract) - USA geochemistry collection
 ### Alaska
 * [USGS Alaska Magnetic Susceptibility](https://scixplorer.org/abs/2026usgs.data.1183M/abstract) -> Magsus from rocks in lab
 
