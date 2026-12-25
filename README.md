@@ -1823,7 +1823,7 @@ geometries
 * [tsg-xr](https://github.com/CSIRO-GeoscienceAnalytics/tsg-xr) -> Load TSG packages into xarray
 ### WellCad
 * [wellcadformats](https://github.com/dew-waterscience/wellcadformats) -> WellCAD ASCII export format reader
-* [pywclread](https://github.com/alt-lu/pywellcad) -> WellCAD binary format reader
+* [pywclread](https://github.com/RichardScottOZ/pywclread) -> WellCAD binary format reader
 * [pywellcad](https://github.com/alt-lu/pywellcad) -> Reader that requires WellCAD installation
 
 ## Geochemistry
