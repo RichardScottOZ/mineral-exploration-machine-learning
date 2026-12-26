@@ -1796,7 +1796,7 @@ geometries
 * [mining-ds-toolkit](https://github.com/matthew-nimmo/mining-ds-toolkit) -> Datamine binary converter
   * [python conversion fork](https://github.com/RichardScottOZ/mining-ds-toolkit)
 
-## Electgromagnetics
+## Electromagnetics
 * [mtpy v2](https://github.com/MTgeophysics/mtpy-v2) -> Magnetotellujrics EDI, EMTFXML, J-file, Z-file, AVG-file reader
 * [pycsamt](https://github.com/earthai-tech/pycsamt) -> Toolkit for controlled-source and natural-source electromagnetic (EM) geophysics — CSAMT, AMT, MT, and TDEM
 * [pyremread(https://github.com/RichardScottOZ/pyemread) -> EM / IP / MT (.tem .pem .sdm .dmp .gdd .ip .inv .cnv .ses .skb)
@@ -2363,7 +2363,6 @@ geometries
 * [Seamless Geology](https://www.mrt.tas.gov.au/products/digital_data/state_deposits_data_download)
 ## New Zealand
 * [Mineral Data Pack](https://www.nzpam.govt.nz/maps-geoscience/minerals-datapack/) -> Mineral Exploration Data Pack
-
 ## North Americia
 * [National-Scale Geophysical, Geologic, and Mineral Resource Data and Grids](https://www.sciencebase.gov/catalog/item/6193e9f3d34eb622f68f13a5) -> Also has some Australia data
 * [Groundwater wells](https://www.hydroshare.org/resource/8b02895f02c14dd1a749bcc5584a5c55/) -> Database
